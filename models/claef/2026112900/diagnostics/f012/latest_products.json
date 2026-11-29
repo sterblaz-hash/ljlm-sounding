@@ -1,0 +1,44 @@
+{
+  "version": 2,
+  "station": 14015,
+  "station_name": "Ljubljana",
+  "sounding_id": "claef_2026112900_f012",
+  "nominal_date": "2026-11-29",
+  "term": "12",
+  "launch_time": null,
+  "processed_at": "2026-11-29T04:12:45.441553Z",
+  "rendered_at": "2026-11-29T04:12:47.656100Z",
+  "latest": {
+    "skewt": "/home/runner/work/ljlm-sounding/ljlm-sounding/models/claef/2026112900/diagnostics/f012/latest_skewt.png",
+    "lowlevel": "/home/runner/work/ljlm-sounding/ljlm-sounding/models/claef/2026112900/diagnostics/f012/latest_lowlevel.png",
+    "skewt_zoom": "/home/runner/work/ljlm-sounding/ljlm-sounding/models/claef/2026112900/diagnostics/f012/latest_skewt_zoom.png",
+    "thetae": "/home/runner/work/ljlm-sounding/ljlm-sounding/models/claef/2026112900/diagnostics/f012/latest_thetae.png",
+    "hodograph": "/home/runner/work/ljlm-sounding/ljlm-sounding/models/claef/2026112900/diagnostics/f012/latest_hodograph.png"
+  },
+  "archive": {
+    "skewt": "/home/runner/work/ljlm-sounding/ljlm-sounding/models/claef/2026112900/diagnostics/f012/2026/11/20261129_12_skewt.png",
+    "lowlevel": "/home/runner/work/ljlm-sounding/ljlm-sounding/models/claef/2026112900/diagnostics/f012/2026/11/20261129_12_lowlevel.png",
+    "skewt_zoom": "/home/runner/work/ljlm-sounding/ljlm-sounding/models/claef/2026112900/diagnostics/f012/2026/11/20261129_12_skewt_zoom.png",
+    "thetae": "/home/runner/work/ljlm-sounding/ljlm-sounding/models/claef/2026112900/diagnostics/f012/2026/11/20261129_12_thetae.png",
+    "hodograph": "/home/runner/work/ljlm-sounding/ljlm-sounding/models/claef/2026112900/diagnostics/f012/2026/11/20261129_12_hodograph.png"
+  },
+  "skewt": "/home/runner/work/ljlm-sounding/ljlm-sounding/models/claef/2026112900/diagnostics/f012/latest_skewt.png",
+  "skewt_zoom": "/home/runner/work/ljlm-sounding/ljlm-sounding/models/claef/2026112900/diagnostics/f012/latest_skewt_zoom.png",
+  "lowlevel": "/home/runner/work/ljlm-sounding/ljlm-sounding/models/claef/2026112900/diagnostics/f012/latest_lowlevel.png",
+  "thetae": "/home/runner/work/ljlm-sounding/ljlm-sounding/models/claef/2026112900/diagnostics/f012/latest_thetae.png",
+  "hodograph": "/home/runner/work/ljlm-sounding/ljlm-sounding/models/claef/2026112900/diagnostics/f012/latest_hodograph.png",
+  "profile_type": "model",
+  "model": "C-LAEF",
+  "run_time": "2026-11-29T00:00:00Z",
+  "valid_time": "2026-11-29T12:00:00Z",
+  "lead_hours": 12,
+  "requested_latitude": 46.0656,
+  "requested_longitude": 14.5122,
+  "grid_latitude": 46.06199999999979,
+  "grid_longitude": 14.508700000000164,
+  "source": {
+    "url": "https://public.hub.geosphere.at/datahub/resources/nwp-v2-1h-1km/filelisting/nwp_2026112900.nc",
+    "etag": "bb53ce6d6284bb46f8a48f9920e62fcf-182",
+    "file_size_bytes": 9503069287
+  }
+}
