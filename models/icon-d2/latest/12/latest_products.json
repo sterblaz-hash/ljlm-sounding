@@ -2,12 +2,12 @@
   "version": 2,
   "station": 14015,
   "station_name": "Ljubljana",
-  "sounding_id": "icon-d2_2026113000_f012",
-  "nominal_date": "2026-11-30",
+  "sounding_id": "icon-d2_2026120100_f012",
+  "nominal_date": "2026-12-01",
   "term": "12",
   "launch_time": null,
-  "processed_at": "2026-11-30T10:02:31Z",
-  "rendered_at": "2026-11-30T10:02:34.343522Z",
+  "processed_at": "2026-12-01T01:09:15Z",
+  "rendered_at": "2026-12-01T01:09:19.172601Z",
   "latest": {
     "skewt": "models/icon-d2/latest/12/skewt.png",
     "lowlevel": "models/icon-d2/latest/12/lowlevel.png",
@@ -16,11 +16,11 @@
     "hodograph": "models/icon-d2/latest/12/hodograph.png"
   },
   "archive": {
-    "skewt": "models/icon-d2/2026113000/diagnostics/f012/2026/11/20261130_12_skewt.png",
-    "lowlevel": "models/icon-d2/2026113000/diagnostics/f012/2026/11/20261130_12_lowlevel.png",
-    "skewt_zoom": "models/icon-d2/2026113000/diagnostics/f012/2026/11/20261130_12_skewt_zoom.png",
-    "thetae": "models/icon-d2/2026113000/diagnostics/f012/2026/11/20261130_12_thetae.png",
-    "hodograph": "models/icon-d2/2026113000/diagnostics/f012/2026/11/20261130_12_hodograph.png"
+    "skewt": "models/icon-d2/2026120100/diagnostics/f012/2026/12/20261201_12_skewt.png",
+    "lowlevel": "models/icon-d2/2026120100/diagnostics/f012/2026/12/20261201_12_lowlevel.png",
+    "skewt_zoom": "models/icon-d2/2026120100/diagnostics/f012/2026/12/20261201_12_skewt_zoom.png",
+    "thetae": "models/icon-d2/2026120100/diagnostics/f012/2026/12/20261201_12_thetae.png",
+    "hodograph": "models/icon-d2/2026120100/diagnostics/f012/2026/12/20261201_12_hodograph.png"
   },
   "skewt": "models/icon-d2/latest/12/skewt.png",
   "skewt_zoom": "models/icon-d2/latest/12/skewt_zoom.png",
@@ -29,8 +29,8 @@
   "hodograph": "models/icon-d2/latest/12/hodograph.png",
   "profile_type": "model",
   "model": "ICON-D2",
-  "run_time": "2026-11-30T00:00:00Z",
-  "valid_time": "2026-11-30T12:00:00Z",
+  "run_time": "2026-12-01T00:00:00Z",
+  "valid_time": "2026-12-01T12:00:00Z",
   "lead_hours": 12,
   "requested_latitude": 46.06562,
   "requested_longitude": 14.51221,
@@ -38,6 +38,6 @@
   "grid_longitude": 14.52,
   "source": "dwd-open-data-native",
   "sounding": "models/icon-d2/latest/12/sounding.json",
-  "verification_date": "2026-11-30",
+  "verification_date": "2026-12-01",
   "verification_term": "12"
 }
