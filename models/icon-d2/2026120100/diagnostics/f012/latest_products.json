@@ -6,8 +6,8 @@
   "nominal_date": "2026-12-01",
   "term": "12",
   "launch_time": null,
-  "processed_at": "2026-12-01T01:09:15Z",
-  "rendered_at": "2026-12-01T01:09:19.172601Z",
+  "processed_at": "2026-12-01T17:32:20Z",
+  "rendered_at": "2026-12-01T17:32:22.300485Z",
   "latest": {
     "skewt": "/home/runner/work/ljlm-sounding/ljlm-sounding/models/icon-d2/2026120100/diagnostics/f012/latest_skewt.png",
     "lowlevel": "/home/runner/work/ljlm-sounding/ljlm-sounding/models/icon-d2/2026120100/diagnostics/f012/latest_lowlevel.png",
