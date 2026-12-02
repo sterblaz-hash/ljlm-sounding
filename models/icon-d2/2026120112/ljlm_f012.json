@@ -78,7 +78,7 @@
   ],
   "top_pressure_requested_hpa": 100.0,
   "compressed_download_mb": 287.63,
-  "fetch_seconds": 135.53,
+  "fetch_seconds": 264.99,
   "z500_m": 5712.4,
   "thickness_1000_500_m": 5420.2,
   "levels": [
@@ -1120,7 +1120,7 @@
   "sounding_id": "icon-d2_2026120112_f012",
   "nominal_date": "2026-12-02",
   "term": "00",
-  "processed_at": "2026-12-01T13:09:28Z",
+  "processed_at": "2026-12-02T11:57:54Z",
   "source_url": "https://opendata.dwd.de/weather/nwp/icon-d2/grib",
   "diagnostic_notes": [
     "Native model levels on the DWD regular latitude/longitude grid; nearest grid point.",
