@@ -1,42 +1,14 @@
 {
   "current_expected": {
-    "key": "2026-12-01_00",
+    "key": "2026-12-01_12",
     "nominal_date": "2026-12-01",
     "status": "ok",
-    "term": "00"
+    "term": "12"
   },
   "special_soundings": {},
   "station": 14015,
   "station_name": "Ljubljana",
   "terms": {
-    "2026-11-17_00": {
-      "archive_file": "data/2026/11/20261117_00.json",
-      "checked_at": "2026-11-19T00:26:40.327550Z",
-      "first_seen_at": "2026-11-17T02:01:35.098917Z",
-      "launch_time": "2026-11-16T23:30:00Z",
-      "missing_after": "2026-11-17T01:50:00Z",
-      "nominal_date": "2026-11-17",
-      "processed_at": "2026-11-18T12:28:49.110014Z",
-      "profile_level_count": 2170,
-      "retrieved_at": "2026-11-17T02:03:48.884521Z",
-      "status": "ok",
-      "term": "00",
-      "waiting_from": "2026-11-17T00:50:00Z"
-    },
-    "2026-11-17_12": {
-      "archive_file": "data/2026/11/20261117_12.json",
-      "checked_at": "2026-11-19T12:26:30.957747Z",
-      "first_seen_at": "2026-11-17T14:01:38.555358Z",
-      "launch_time": "2026-11-17T11:30:00Z",
-      "missing_after": "2026-11-17T13:50:00Z",
-      "nominal_date": "2026-11-17",
-      "processed_at": "2026-11-19T12:28:00.666432Z",
-      "profile_level_count": 1861,
-      "retrieved_at": "2026-11-17T14:04:31.021429Z",
-      "status": "ok",
-      "term": "12",
-      "waiting_from": "2026-11-17T12:50:00Z"
-    },
     "2026-11-18_00": {
       "archive_file": "data/2026/11/20261118_00.json",
       "checked_at": "2026-11-20T00:26:37.521425Z",
@@ -375,12 +347,12 @@
     },
     "2026-11-30_00": {
       "archive_file": "data/2026/11/20261130_00.json",
-      "checked_at": "2026-12-01T12:26:33.106093Z",
+      "checked_at": "2026-12-02T00:26:43.795433Z",
       "first_seen_at": "2026-11-30T02:01:48.428133Z",
       "launch_time": "2026-11-29T23:30:00Z",
       "missing_after": "2026-11-30T01:50:00Z",
       "nominal_date": "2026-11-30",
-      "processed_at": "2026-12-01T12:28:23.630345Z",
+      "processed_at": "2026-12-02T00:30:38.539701Z",
       "profile_level_count": 1496,
       "retrieved_at": "2026-11-30T02:04:13.601974Z",
       "status": "ok",
@@ -389,12 +361,12 @@
     },
     "2026-11-30_12": {
       "archive_file": "data/2026/11/20261130_12.json",
-      "checked_at": "2026-12-01T12:26:33.106093Z",
+      "checked_at": "2026-12-02T00:26:43.795433Z",
       "first_seen_at": "2026-11-30T12:26:32.875955Z",
       "launch_time": "2026-11-30T11:30:00Z",
       "missing_after": "2026-11-30T13:50:00Z",
       "nominal_date": "2026-11-30",
-      "processed_at": "2026-12-01T12:28:27.617929Z",
+      "processed_at": "2026-12-02T00:30:42.422465Z",
       "profile_level_count": 1921,
       "retrieved_at": "2026-11-30T12:27:58.961305Z",
       "status": "ok",
@@ -403,12 +375,12 @@
     },
     "2026-12-01_00": {
       "archive_file": "data/2026/12/20261201_00.json",
-      "checked_at": "2026-12-01T12:26:33.106093Z",
+      "checked_at": "2026-12-02T00:26:43.795433Z",
       "first_seen_at": "2026-12-01T00:31:42.799358Z",
       "launch_time": "2026-11-30T23:30:00Z",
       "missing_after": "2026-12-01T01:50:00Z",
       "nominal_date": "2026-12-01",
-      "processed_at": "2026-12-01T12:28:31.389465Z",
+      "processed_at": "2026-12-02T00:30:46.200204Z",
       "profile_level_count": 1988,
       "retrieved_at": "2026-12-01T00:36:10.367314Z",
       "status": "ok",
@@ -417,19 +389,33 @@
     },
     "2026-12-01_12": {
       "archive_file": "data/2026/12/20261201_12.json",
-      "checked_at": "2026-12-01T12:26:33.106093Z",
+      "checked_at": "2026-12-02T00:26:43.795433Z",
       "first_seen_at": "2026-12-01T12:26:33.106093Z",
       "launch_time": "2026-12-01T11:30:00Z",
       "missing_after": "2026-12-01T13:50:00Z",
       "nominal_date": "2026-12-01",
-      "processed_at": "2026-12-01T12:28:39.399608Z",
-      "profile_level_count": 1537,
+      "processed_at": "2026-12-02T00:30:50.148702Z",
+      "profile_level_count": 1834,
       "retrieved_at": "2026-12-01T12:28:15.794052Z",
       "status": "ok",
       "term": "12",
       "waiting_from": "2026-12-01T12:50:00Z"
+    },
+    "2026-12-02_00": {
+      "archive_file": "data/2026/12/20261202_00.json",
+      "checked_at": "2026-12-02T00:26:43.795433Z",
+      "first_seen_at": "2026-12-02T00:26:43.795433Z",
+      "launch_time": "2026-12-01T23:30:00Z",
+      "missing_after": "2026-12-02T01:50:00Z",
+      "nominal_date": "2026-12-02",
+      "processed_at": "2026-12-02T00:30:57.989071Z",
+      "profile_level_count": 1578,
+      "retrieved_at": "2026-12-02T00:30:34.635069Z",
+      "status": "ok",
+      "term": "00",
+      "waiting_from": "2026-12-02T00:50:00Z"
     }
   },
-  "updated_at": "2026-12-01T12:26:33.106093Z",
+  "updated_at": "2026-12-02T00:26:43.795433Z",
   "version": 1
 }
