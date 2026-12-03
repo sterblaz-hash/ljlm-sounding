@@ -1,17 +1,5 @@
 {
   "packages": {
-    "Z__C_EDZW_20261130152602_bda01%2Ctemp_bufr_999999_999999__MW_175.bin": {
-      "contains_ljlm": false,
-      "scanned_at": "2026-12-01T00:33:18.341861Z"
-    },
-    "Z__C_EDZW_20261130154902_bda01%2Ctemp_bufr_999999_999999__MW_176.bin": {
-      "contains_ljlm": false,
-      "scanned_at": "2026-12-01T00:33:17.774010Z"
-    },
-    "Z__C_EDZW_20261130154909_bda01%2Ctemp_bufr_999999_999999__MW_177.bin": {
-      "contains_ljlm": false,
-      "scanned_at": "2026-12-01T00:33:14.549526Z"
-    },
     "Z__C_EDZW_20261130155800_bda01%2Ctemp_bufr_999999_999999__MW_178.bin": {
       "contains_ljlm": false,
       "scanned_at": "2026-12-01T00:33:11.821136Z"
@@ -2609,8 +2597,20 @@
     "Z__C_EDZW_20261203150410_bda01%2Ctemp_bufr_999999_999999__MW_821.bin": {
       "contains_ljlm": false,
       "scanned_at": "2026-12-03T15:21:12.662419Z"
+    },
+    "Z__C_EDZW_20261203152602_bda01%2Ctemp_bufr_999999_999999__MW_822.bin": {
+      "contains_ljlm": false,
+      "scanned_at": "2026-12-03T15:57:49.716451Z"
+    },
+    "Z__C_EDZW_20261203154902_bda01%2Ctemp_bufr_999999_999999__MW_823.bin": {
+      "contains_ljlm": false,
+      "scanned_at": "2026-12-03T15:57:48.316508Z"
+    },
+    "Z__C_EDZW_20261203154907_bda01%2Ctemp_bufr_999999_999999__MW_824.bin": {
+      "contains_ljlm": false,
+      "scanned_at": "2026-12-03T15:57:40.668004Z"
     }
   },
-  "updated_at": "2026-12-03T15:25:31.085816Z",
+  "updated_at": "2026-12-03T15:57:49.716802Z",
   "version": 1
 }
