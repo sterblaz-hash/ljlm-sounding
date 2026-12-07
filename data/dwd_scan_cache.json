@@ -1,9 +1,5 @@
 {
   "packages": {
-    "Z__C_EDZW_20261204094800_bda01%2Ctemp_bufr_999999_999999__MW_972.bin": {
-      "contains_ljlm": false,
-      "scanned_at": "2026-12-04T12:27:27.735241Z"
-    },
     "Z__C_EDZW_20261204100102_bda01%2Ctemp_bufr_999999_999999__MW_973.bin": {
       "contains_ljlm": false,
       "scanned_at": "2026-12-04T12:27:27.096296Z"
@@ -2185,6 +2181,6 @@
       "scanned_at": "2026-12-07T09:04:23.675498Z"
     }
   },
-  "updated_at": "2026-12-07T09:04:50.629826Z",
+  "updated_at": "2026-12-07T09:57:40.213574Z",
   "version": 1
 }
