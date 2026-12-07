@@ -1,0 +1,2541 @@
+{
+  "station": 14015,
+  "station_name": "Ljubljana",
+  "launch_time": "2026-12-06T23:30:00Z",
+  "latitude": 46.06562,
+  "longitude": 14.51218,
+  "qc": {
+    "raw_counts": {
+      "pressure": 149,
+      "temperature": 149,
+      "dewpoint": 149,
+      "height": 149,
+      "wind_speed": 149,
+      "wind_direction": 149,
+      "time_period": 149,
+      "latitude_displacement": 149,
+      "longitude_displacement": 149
+    },
+    "profile_level_count": 149,
+    "discarded_unmatched_pressure_values": 0
+  },
+  "trajectory": {
+    "available": true,
+    "source": "BUFR latitude/longitude displacement",
+    "segment": "ascent",
+    "raw_point_count": 149,
+    "display_point_count": 16,
+    "duration_s": 296.0,
+    "max_height_m": 1816.0,
+    "start": {
+      "time_s": 0.0,
+      "pressure_hpa": 1003.5,
+      "height_m": 299.0,
+      "latitude": 46.06562,
+      "longitude": 14.51218
+    },
+    "end": {
+      "time_s": 296.0,
+      "pressure_hpa": 828.0,
+      "height_m": 1816.0,
+      "latitude": 46.05351,
+      "longitude": 14.48614
+    },
+    "standard_levels": {
+      "925": {
+        "time_s": 122.0,
+        "pressure_hpa": 925.0,
+        "height_m": 942.0,
+        "latitude": 46.06617,
+        "longitude": 14.50712
+      },
+      "850": {
+        "time_s": 258.0,
+        "pressure_hpa": 850.0,
+        "height_m": 1609.0,
+        "latitude": 46.05733,
+        "longitude": 14.49154
+      }
+    },
+    "points": [
+      {
+        "time_s": 0.0,
+        "pressure_hpa": 1003.5,
+        "height_m": 299.0,
+        "latitude": 46.06562,
+        "longitude": 14.51218
+      },
+      {
+        "time_s": 20.0,
+        "pressure_hpa": 983.6,
+        "height_m": 459.0,
+        "latitude": 46.06598,
+        "longitude": 14.51184
+      },
+      {
+        "time_s": 40.0,
+        "pressure_hpa": 969.3,
+        "height_m": 575.0,
+        "latitude": 46.06616,
+        "longitude": 14.51126
+      },
+      {
+        "time_s": 60.0,
+        "pressure_hpa": 956.9,
+        "height_m": 676.0,
+        "latitude": 46.06658,
+        "longitude": 14.5103
+      },
+      {
+        "time_s": 80.0,
+        "pressure_hpa": 947.0,
+        "height_m": 758.0,
+        "latitude": 46.06648,
+        "longitude": 14.50944
+      },
+      {
+        "time_s": 100.0,
+        "pressure_hpa": 935.9,
+        "height_m": 850.0,
+        "latitude": 46.06649,
+        "longitude": 14.5082
+      },
+      {
+        "time_s": 120.0,
+        "pressure_hpa": 925.9,
+        "height_m": 934.0,
+        "latitude": 46.06614,
+        "longitude": 14.50729
+      },
+      {
+        "time_s": 140.0,
+        "pressure_hpa": 916.4,
+        "height_m": 1014.0,
+        "latitude": 46.06581,
+        "longitude": 14.50629
+      },
+      {
+        "time_s": 160.0,
+        "pressure_hpa": 907.0,
+        "height_m": 1094.0,
+        "latitude": 46.0653,
+        "longitude": 14.50455
+      },
+      {
+        "time_s": 180.0,
+        "pressure_hpa": 896.6,
+        "height_m": 1185.0,
+        "latitude": 46.06432,
+        "longitude": 14.50258
+      },
+      {
+        "time_s": 200.0,
+        "pressure_hpa": 885.5,
+        "height_m": 1284.0,
+        "latitude": 46.0629,
+        "longitude": 14.49989
+      },
+      {
+        "time_s": 220.0,
+        "pressure_hpa": 873.3,
+        "height_m": 1395.0,
+        "latitude": 46.06111,
+        "longitude": 14.49738
+      },
+      {
+        "time_s": 240.0,
+        "pressure_hpa": 860.7,
+        "height_m": 1510.0,
+        "latitude": 46.05919,
+        "longitude": 14.49444
+      },
+      {
+        "time_s": 260.0,
+        "pressure_hpa": 848.7,
+        "height_m": 1621.0,
+        "latitude": 46.0571,
+        "longitude": 14.49134
+      },
+      {
+        "time_s": 280.0,
+        "pressure_hpa": 837.6,
+        "height_m": 1725.0,
+        "latitude": 46.05515,
+        "longitude": 14.48837
+      },
+      {
+        "time_s": 296.0,
+        "pressure_hpa": 828.0,
+        "height_m": 1816.0,
+        "latitude": 46.05351,
+        "longitude": 14.48614
+      }
+    ]
+  },
+  "levels": [
+    {
+      "pressure_hpa": 1003.5,
+      "height_m": 299.0,
+      "temperature_c": -1.13,
+      "dewpoint_c": -5.0,
+      "relative_humidity_pct": 75.0,
+      "potential_temperature_k": 271.75,
+      "equivalent_potential_temperature_k": 279.01,
+      "wind_speed_ms": 2.4,
+      "wind_direction_deg": 139.0
+    },
+    {
+      "pressure_hpa": 1003.4,
+      "height_m": 300.0,
+      "temperature_c": -1.42,
+      "dewpoint_c": -5.37,
+      "relative_humidity_pct": 74.4,
+      "potential_temperature_k": 271.47,
+      "equivalent_potential_temperature_k": 278.53,
+      "wind_speed_ms": 2.4,
+      "wind_direction_deg": 140.0
+    },
+    {
+      "pressure_hpa": 999.5,
+      "height_m": 331.0,
+      "temperature_c": -1.62,
+      "dewpoint_c": -5.64,
+      "relative_humidity_pct": 74.0,
+      "potential_temperature_k": 271.57,
+      "equivalent_potential_temperature_k": 278.52,
+      "wind_speed_ms": 2.4,
+      "wind_direction_deg": 140.0
+    },
+    {
+      "pressure_hpa": 997.5,
+      "height_m": 347.0,
+      "temperature_c": -1.81,
+      "dewpoint_c": -5.92,
+      "relative_humidity_pct": 73.5,
+      "potential_temperature_k": 271.53,
+      "equivalent_potential_temperature_k": 278.36,
+      "wind_speed_ms": 2.3,
+      "wind_direction_deg": 139.0
+    },
+    {
+      "pressure_hpa": 995.5,
+      "height_m": 363.0,
+      "temperature_c": -1.91,
+      "dewpoint_c": -6.1,
+      "relative_humidity_pct": 73.0,
+      "potential_temperature_k": 271.59,
+      "equivalent_potential_temperature_k": 278.34,
+      "wind_speed_ms": 2.2,
+      "wind_direction_deg": 140.0
+    },
+    {
+      "pressure_hpa": 993.5,
+      "height_m": 379.0,
+      "temperature_c": -2.14,
+      "dewpoint_c": -6.02,
+      "relative_humidity_pct": 74.7,
+      "potential_temperature_k": 271.52,
+      "equivalent_potential_temperature_k": 278.32,
+      "wind_speed_ms": 2.2,
+      "wind_direction_deg": 141.0
+    },
+    {
+      "pressure_hpa": 991.5,
+      "height_m": 395.0,
+      "temperature_c": -2.23,
+      "dewpoint_c": -5.84,
+      "relative_humidity_pct": 76.3,
+      "potential_temperature_k": 271.58,
+      "equivalent_potential_temperature_k": 278.49,
+      "wind_speed_ms": 2.3,
+      "wind_direction_deg": 142.0
+    },
+    {
+      "pressure_hpa": 989.5,
+      "height_m": 411.0,
+      "temperature_c": -2.34,
+      "dewpoint_c": -5.74,
+      "relative_humidity_pct": 77.5,
+      "potential_temperature_k": 271.63,
+      "equivalent_potential_temperature_k": 278.6,
+      "wind_speed_ms": 2.2,
+      "wind_direction_deg": 140.0
+    },
+    {
+      "pressure_hpa": 987.5,
+      "height_m": 427.0,
+      "temperature_c": -2.5,
+      "dewpoint_c": -5.83,
+      "relative_humidity_pct": 77.9,
+      "potential_temperature_k": 271.62,
+      "equivalent_potential_temperature_k": 278.56,
+      "wind_speed_ms": 2.3,
+      "wind_direction_deg": 139.0
+    },
+    {
+      "pressure_hpa": 985.5,
+      "height_m": 443.0,
+      "temperature_c": -2.56,
+      "dewpoint_c": -5.88,
+      "relative_humidity_pct": 77.9,
+      "potential_temperature_k": 271.72,
+      "equivalent_potential_temperature_k": 278.65,
+      "wind_speed_ms": 2.3,
+      "wind_direction_deg": 135.0
+    },
+    {
+      "pressure_hpa": 983.6,
+      "height_m": 459.0,
+      "temperature_c": -2.68,
+      "dewpoint_c": -5.96,
+      "relative_humidity_pct": 78.1,
+      "potential_temperature_k": 271.75,
+      "equivalent_potential_temperature_k": 278.66,
+      "wind_speed_ms": 2.3,
+      "wind_direction_deg": 130.0
+    },
+    {
+      "pressure_hpa": 981.6,
+      "height_m": 475.0,
+      "temperature_c": -2.72,
+      "dewpoint_c": -6.02,
+      "relative_humidity_pct": 78.0,
+      "potential_temperature_k": 271.87,
+      "equivalent_potential_temperature_k": 278.76,
+      "wind_speed_ms": 2.3,
+      "wind_direction_deg": 127.0
+    },
+    {
+      "pressure_hpa": 979.6,
+      "height_m": 491.0,
+      "temperature_c": -2.81,
+      "dewpoint_c": -6.01,
+      "relative_humidity_pct": 78.6,
+      "potential_temperature_k": 271.94,
+      "equivalent_potential_temperature_k": 278.85,
+      "wind_speed_ms": 2.3,
+      "wind_direction_deg": 125.0
+    },
+    {
+      "pressure_hpa": 978.0,
+      "height_m": 503.0,
+      "temperature_c": -2.9,
+      "dewpoint_c": -5.91,
+      "relative_humidity_pct": 79.7,
+      "potential_temperature_k": 271.97,
+      "equivalent_potential_temperature_k": 278.95,
+      "wind_speed_ms": 2.3,
+      "wind_direction_deg": 124.0
+    },
+    {
+      "pressure_hpa": 976.8,
+      "height_m": 513.0,
+      "temperature_c": -3.01,
+      "dewpoint_c": -5.83,
+      "relative_humidity_pct": 80.9,
+      "potential_temperature_k": 271.96,
+      "equivalent_potential_temperature_k": 278.98,
+      "wind_speed_ms": 2.5,
+      "wind_direction_deg": 123.0
+    },
+    {
+      "pressure_hpa": 975.7,
+      "height_m": 522.0,
+      "temperature_c": -3.17,
+      "dewpoint_c": -5.83,
+      "relative_humidity_pct": 81.8,
+      "potential_temperature_k": 271.88,
+      "equivalent_potential_temperature_k": 278.91,
+      "wind_speed_ms": 2.7,
+      "wind_direction_deg": 124.0
+    },
+    {
+      "pressure_hpa": 974.4,
+      "height_m": 532.0,
+      "temperature_c": -3.24,
+      "dewpoint_c": -5.77,
+      "relative_humidity_pct": 82.6,
+      "potential_temperature_k": 271.92,
+      "equivalent_potential_temperature_k": 278.98,
+      "wind_speed_ms": 2.9,
+      "wind_direction_deg": 123.0
+    },
+    {
+      "pressure_hpa": 972.9,
+      "height_m": 545.0,
+      "temperature_c": -3.42,
+      "dewpoint_c": -5.84,
+      "relative_humidity_pct": 83.3,
+      "potential_temperature_k": 271.86,
+      "equivalent_potential_temperature_k": 278.9,
+      "wind_speed_ms": 3.0,
+      "wind_direction_deg": 121.0
+    },
+    {
+      "pressure_hpa": 971.8,
+      "height_m": 554.0,
+      "temperature_c": -3.53,
+      "dewpoint_c": -5.85,
+      "relative_humidity_pct": 83.9,
+      "potential_temperature_k": 271.83,
+      "equivalent_potential_temperature_k": 278.87,
+      "wind_speed_ms": 3.2,
+      "wind_direction_deg": 120.0
+    },
+    {
+      "pressure_hpa": 970.7,
+      "height_m": 563.0,
+      "temperature_c": -3.57,
+      "dewpoint_c": -5.78,
+      "relative_humidity_pct": 84.6,
+      "potential_temperature_k": 271.88,
+      "equivalent_potential_temperature_k": 278.97,
+      "wind_speed_ms": 3.3,
+      "wind_direction_deg": 119.0
+    },
+    {
+      "pressure_hpa": 969.3,
+      "height_m": 575.0,
+      "temperature_c": -3.73,
+      "dewpoint_c": -5.82,
+      "relative_humidity_pct": 85.4,
+      "potential_temperature_k": 271.83,
+      "equivalent_potential_temperature_k": 278.9,
+      "wind_speed_ms": 3.4,
+      "wind_direction_deg": 116.0
+    },
+    {
+      "pressure_hpa": 967.6,
+      "height_m": 588.0,
+      "temperature_c": -3.89,
+      "dewpoint_c": -5.87,
+      "relative_humidity_pct": 86.1,
+      "potential_temperature_k": 271.81,
+      "equivalent_potential_temperature_k": 278.87,
+      "wind_speed_ms": 3.5,
+      "wind_direction_deg": 114.0
+    },
+    {
+      "pressure_hpa": 966.3,
+      "height_m": 598.0,
+      "temperature_c": -3.98,
+      "dewpoint_c": -5.86,
+      "relative_humidity_pct": 86.7,
+      "potential_temperature_k": 271.82,
+      "equivalent_potential_temperature_k": 278.89,
+      "wind_speed_ms": 3.6,
+      "wind_direction_deg": 113.0
+    },
+    {
+      "pressure_hpa": 965.1,
+      "height_m": 609.0,
+      "temperature_c": -4.07,
+      "dewpoint_c": -5.85,
+      "relative_humidity_pct": 87.4,
+      "potential_temperature_k": 271.82,
+      "equivalent_potential_temperature_k": 278.91,
+      "wind_speed_ms": 3.6,
+      "wind_direction_deg": 110.0
+    },
+    {
+      "pressure_hpa": 964.1,
+      "height_m": 617.0,
+      "temperature_c": -4.18,
+      "dewpoint_c": -5.86,
+      "relative_humidity_pct": 88.1,
+      "potential_temperature_k": 271.79,
+      "equivalent_potential_temperature_k": 278.88,
+      "wind_speed_ms": 3.6,
+      "wind_direction_deg": 107.0
+    },
+    {
+      "pressure_hpa": 962.6,
+      "height_m": 629.0,
+      "temperature_c": -4.29,
+      "dewpoint_c": -5.88,
+      "relative_humidity_pct": 88.6,
+      "potential_temperature_k": 271.8,
+      "equivalent_potential_temperature_k": 278.89,
+      "wind_speed_ms": 3.6,
+      "wind_direction_deg": 105.0
+    },
+    {
+      "pressure_hpa": 961.1,
+      "height_m": 641.0,
+      "temperature_c": -4.43,
+      "dewpoint_c": -5.9,
+      "relative_humidity_pct": 89.5,
+      "potential_temperature_k": 271.78,
+      "equivalent_potential_temperature_k": 278.87,
+      "wind_speed_ms": 3.6,
+      "wind_direction_deg": 104.0
+    },
+    {
+      "pressure_hpa": 960.1,
+      "height_m": 650.0,
+      "temperature_c": -4.5,
+      "dewpoint_c": -5.85,
+      "relative_humidity_pct": 90.3,
+      "potential_temperature_k": 271.79,
+      "equivalent_potential_temperature_k": 278.91,
+      "wind_speed_ms": 3.7,
+      "wind_direction_deg": 103.0
+    },
+    {
+      "pressure_hpa": 958.8,
+      "height_m": 660.0,
+      "temperature_c": -4.59,
+      "dewpoint_c": -5.84,
+      "relative_humidity_pct": 91.0,
+      "potential_temperature_k": 271.81,
+      "equivalent_potential_temperature_k": 278.94,
+      "wind_speed_ms": 3.7,
+      "wind_direction_deg": 102.0
+    },
+    {
+      "pressure_hpa": 957.9,
+      "height_m": 668.0,
+      "temperature_c": -4.65,
+      "dewpoint_c": -5.81,
+      "relative_humidity_pct": 91.6,
+      "potential_temperature_k": 271.82,
+      "equivalent_potential_temperature_k": 278.98,
+      "wind_speed_ms": 3.9,
+      "wind_direction_deg": 102.0
+    },
+    {
+      "pressure_hpa": 956.9,
+      "height_m": 676.0,
+      "temperature_c": -4.74,
+      "dewpoint_c": -5.8,
+      "relative_humidity_pct": 92.3,
+      "potential_temperature_k": 271.81,
+      "equivalent_potential_temperature_k": 278.98,
+      "wind_speed_ms": 4.0,
+      "wind_direction_deg": 103.0
+    },
+    {
+      "pressure_hpa": 955.9,
+      "height_m": 684.0,
+      "temperature_c": -4.83,
+      "dewpoint_c": -5.77,
+      "relative_humidity_pct": 93.1,
+      "potential_temperature_k": 271.8,
+      "equivalent_potential_temperature_k": 278.99,
+      "wind_speed_ms": 4.1,
+      "wind_direction_deg": 102.0
+    },
+    {
+      "pressure_hpa": 954.9,
+      "height_m": 692.0,
+      "temperature_c": -4.88,
+      "dewpoint_c": -5.73,
+      "relative_humidity_pct": 93.8,
+      "potential_temperature_k": 271.83,
+      "equivalent_potential_temperature_k": 279.05,
+      "wind_speed_ms": 4.2,
+      "wind_direction_deg": 101.0
+    },
+    {
+      "pressure_hpa": 953.9,
+      "height_m": 700.0,
+      "temperature_c": -5.01,
+      "dewpoint_c": -5.78,
+      "relative_humidity_pct": 94.3,
+      "potential_temperature_k": 271.78,
+      "equivalent_potential_temperature_k": 278.98,
+      "wind_speed_ms": 4.3,
+      "wind_direction_deg": 100.0
+    },
+    {
+      "pressure_hpa": 952.7,
+      "height_m": 710.0,
+      "temperature_c": -5.08,
+      "dewpoint_c": -5.78,
+      "relative_humidity_pct": 94.8,
+      "potential_temperature_k": 271.81,
+      "equivalent_potential_temperature_k": 279.02,
+      "wind_speed_ms": 4.3,
+      "wind_direction_deg": 99.0
+    },
+    {
+      "pressure_hpa": 951.7,
+      "height_m": 719.0,
+      "temperature_c": -5.24,
+      "dewpoint_c": -5.88,
+      "relative_humidity_pct": 95.2,
+      "potential_temperature_k": 271.73,
+      "equivalent_potential_temperature_k": 278.89,
+      "wind_speed_ms": 4.2,
+      "wind_direction_deg": 98.0
+    },
+    {
+      "pressure_hpa": 950.9,
+      "height_m": 726.0,
+      "temperature_c": -5.3,
+      "dewpoint_c": -5.89,
+      "relative_humidity_pct": 95.6,
+      "potential_temperature_k": 271.73,
+      "equivalent_potential_temperature_k": 278.89,
+      "wind_speed_ms": 4.2,
+      "wind_direction_deg": 96.0
+    },
+    {
+      "pressure_hpa": 949.9,
+      "height_m": 734.0,
+      "temperature_c": -5.38,
+      "dewpoint_c": -5.9,
+      "relative_humidity_pct": 96.1,
+      "potential_temperature_k": 271.73,
+      "equivalent_potential_temperature_k": 278.9,
+      "wind_speed_ms": 4.1,
+      "wind_direction_deg": 96.0
+    },
+    {
+      "pressure_hpa": 948.7,
+      "height_m": 743.0,
+      "temperature_c": -5.47,
+      "dewpoint_c": -5.92,
+      "relative_humidity_pct": 96.6,
+      "potential_temperature_k": 271.74,
+      "equivalent_potential_temperature_k": 278.9,
+      "wind_speed_ms": 4.0,
+      "wind_direction_deg": 95.0
+    },
+    {
+      "pressure_hpa": 947.8,
+      "height_m": 751.0,
+      "temperature_c": -5.58,
+      "dewpoint_c": -5.97,
+      "relative_humidity_pct": 97.1,
+      "potential_temperature_k": 271.7,
+      "equivalent_potential_temperature_k": 278.84,
+      "wind_speed_ms": 4.0,
+      "wind_direction_deg": 94.0
+    },
+    {
+      "pressure_hpa": 947.0,
+      "height_m": 758.0,
+      "temperature_c": -5.63,
+      "dewpoint_c": -5.96,
+      "relative_humidity_pct": 97.5,
+      "potential_temperature_k": 271.71,
+      "equivalent_potential_temperature_k": 278.87,
+      "wind_speed_ms": 3.9,
+      "wind_direction_deg": 91.0
+    },
+    {
+      "pressure_hpa": 946.1,
+      "height_m": 765.0,
+      "temperature_c": -5.72,
+      "dewpoint_c": -5.98,
+      "relative_humidity_pct": 98.0,
+      "potential_temperature_k": 271.7,
+      "equivalent_potential_temperature_k": 278.85,
+      "wind_speed_ms": 3.9,
+      "wind_direction_deg": 89.0
+    },
+    {
+      "pressure_hpa": 945.2,
+      "height_m": 772.0,
+      "temperature_c": -5.7,
+      "dewpoint_c": -5.91,
+      "relative_humidity_pct": 98.4,
+      "potential_temperature_k": 271.79,
+      "equivalent_potential_temperature_k": 278.99,
+      "wind_speed_ms": 3.9,
+      "wind_direction_deg": 86.0
+    },
+    {
+      "pressure_hpa": 944.0,
+      "height_m": 782.0,
+      "temperature_c": -5.83,
+      "dewpoint_c": -6.01,
+      "relative_humidity_pct": 98.6,
+      "potential_temperature_k": 271.76,
+      "equivalent_potential_temperature_k": 278.91,
+      "wind_speed_ms": 3.8,
+      "wind_direction_deg": 84.0
+    },
+    {
+      "pressure_hpa": 943.1,
+      "height_m": 790.0,
+      "temperature_c": -5.85,
+      "dewpoint_c": -6.02,
+      "relative_humidity_pct": 98.7,
+      "potential_temperature_k": 271.81,
+      "equivalent_potential_temperature_k": 278.97,
+      "wind_speed_ms": 3.8,
+      "wind_direction_deg": 82.0
+    },
+    {
+      "pressure_hpa": 941.8,
+      "height_m": 800.0,
+      "temperature_c": -6.01,
+      "dewpoint_c": -6.18,
+      "relative_humidity_pct": 98.7,
+      "potential_temperature_k": 271.76,
+      "equivalent_potential_temperature_k": 278.83,
+      "wind_speed_ms": 3.8,
+      "wind_direction_deg": 81.0
+    },
+    {
+      "pressure_hpa": 940.6,
+      "height_m": 811.0,
+      "temperature_c": -6.08,
+      "dewpoint_c": -6.23,
+      "relative_humidity_pct": 98.9,
+      "potential_temperature_k": 271.78,
+      "equivalent_potential_temperature_k": 278.85,
+      "wind_speed_ms": 3.8,
+      "wind_direction_deg": 81.0
+    },
+    {
+      "pressure_hpa": 939.5,
+      "height_m": 820.0,
+      "temperature_c": -6.06,
+      "dewpoint_c": -6.18,
+      "relative_humidity_pct": 99.1,
+      "potential_temperature_k": 271.9,
+      "equivalent_potential_temperature_k": 278.99,
+      "wind_speed_ms": 3.9,
+      "wind_direction_deg": 82.0
+    },
+    {
+      "pressure_hpa": 938.3,
+      "height_m": 830.0,
+      "temperature_c": -6.08,
+      "dewpoint_c": -6.19,
+      "relative_humidity_pct": 99.2,
+      "potential_temperature_k": 271.97,
+      "equivalent_potential_temperature_k": 279.08,
+      "wind_speed_ms": 4.0,
+      "wind_direction_deg": 83.0
+    },
+    {
+      "pressure_hpa": 937.0,
+      "height_m": 840.0,
+      "temperature_c": -6.2,
+      "dewpoint_c": -6.29,
+      "relative_humidity_pct": 99.3,
+      "potential_temperature_k": 271.96,
+      "equivalent_potential_temperature_k": 279.02,
+      "wind_speed_ms": 4.2,
+      "wind_direction_deg": 81.0
+    },
+    {
+      "pressure_hpa": 935.9,
+      "height_m": 850.0,
+      "temperature_c": -6.26,
+      "dewpoint_c": -6.36,
+      "relative_humidity_pct": 99.2,
+      "potential_temperature_k": 271.99,
+      "equivalent_potential_temperature_k": 279.03,
+      "wind_speed_ms": 4.3,
+      "wind_direction_deg": 80.0
+    },
+    {
+      "pressure_hpa": 934.9,
+      "height_m": 858.0,
+      "temperature_c": -6.33,
+      "dewpoint_c": -6.43,
+      "relative_humidity_pct": 99.2,
+      "potential_temperature_k": 272.0,
+      "equivalent_potential_temperature_k": 279.01,
+      "wind_speed_ms": 4.3,
+      "wind_direction_deg": 79.0
+    },
+    {
+      "pressure_hpa": 934.0,
+      "height_m": 866.0,
+      "temperature_c": -6.33,
+      "dewpoint_c": -6.42,
+      "relative_humidity_pct": 99.3,
+      "potential_temperature_k": 272.08,
+      "equivalent_potential_temperature_k": 279.1,
+      "wind_speed_ms": 4.3,
+      "wind_direction_deg": 78.0
+    },
+    {
+      "pressure_hpa": 933.3,
+      "height_m": 872.0,
+      "temperature_c": -6.35,
+      "dewpoint_c": -6.42,
+      "relative_humidity_pct": 99.5,
+      "potential_temperature_k": 272.11,
+      "equivalent_potential_temperature_k": 279.14,
+      "wind_speed_ms": 4.2,
+      "wind_direction_deg": 75.0
+    },
+    {
+      "pressure_hpa": 932.1,
+      "height_m": 882.0,
+      "temperature_c": -6.4,
+      "dewpoint_c": -6.46,
+      "relative_humidity_pct": 99.5,
+      "potential_temperature_k": 272.16,
+      "equivalent_potential_temperature_k": 279.18,
+      "wind_speed_ms": 4.2,
+      "wind_direction_deg": 74.0
+    },
+    {
+      "pressure_hpa": 930.7,
+      "height_m": 893.0,
+      "temperature_c": -6.51,
+      "dewpoint_c": -6.58,
+      "relative_humidity_pct": 99.5,
+      "potential_temperature_k": 272.17,
+      "equivalent_potential_temperature_k": 279.13,
+      "wind_speed_ms": 4.1,
+      "wind_direction_deg": 73.0
+    },
+    {
+      "pressure_hpa": 929.9,
+      "height_m": 900.0,
+      "temperature_c": -6.58,
+      "dewpoint_c": -6.65,
+      "relative_humidity_pct": 99.5,
+      "potential_temperature_k": 272.16,
+      "equivalent_potential_temperature_k": 279.1,
+      "wind_speed_ms": 4.0,
+      "wind_direction_deg": 72.0
+    },
+    {
+      "pressure_hpa": 928.3,
+      "height_m": 913.0,
+      "temperature_c": -6.65,
+      "dewpoint_c": -6.73,
+      "relative_humidity_pct": 99.4,
+      "potential_temperature_k": 272.23,
+      "equivalent_potential_temperature_k": 279.13,
+      "wind_speed_ms": 4.1,
+      "wind_direction_deg": 71.0
+    },
+    {
+      "pressure_hpa": 927.6,
+      "height_m": 919.0,
+      "temperature_c": -6.7,
+      "dewpoint_c": -6.77,
+      "relative_humidity_pct": 99.5,
+      "potential_temperature_k": 272.23,
+      "equivalent_potential_temperature_k": 279.13,
+      "wind_speed_ms": 4.1,
+      "wind_direction_deg": 70.0
+    },
+    {
+      "pressure_hpa": 926.7,
+      "height_m": 927.0,
+      "temperature_c": -6.74,
+      "dewpoint_c": -6.82,
+      "relative_humidity_pct": 99.4,
+      "potential_temperature_k": 272.27,
+      "equivalent_potential_temperature_k": 279.14,
+      "wind_speed_ms": 4.2,
+      "wind_direction_deg": 69.0
+    },
+    {
+      "pressure_hpa": 925.9,
+      "height_m": 934.0,
+      "temperature_c": -6.83,
+      "dewpoint_c": -6.9,
+      "relative_humidity_pct": 99.5,
+      "potential_temperature_k": 272.24,
+      "equivalent_potential_temperature_k": 279.08,
+      "wind_speed_ms": 4.3,
+      "wind_direction_deg": 68.0
+    },
+    {
+      "pressure_hpa": 925.0,
+      "height_m": 942.0,
+      "temperature_c": -6.88,
+      "dewpoint_c": -6.94,
+      "relative_humidity_pct": 99.5,
+      "potential_temperature_k": 272.27,
+      "equivalent_potential_temperature_k": 279.1,
+      "wind_speed_ms": 4.4,
+      "wind_direction_deg": 67.0
+    },
+    {
+      "pressure_hpa": 924.1,
+      "height_m": 949.0,
+      "temperature_c": -6.95,
+      "dewpoint_c": -7.0,
+      "relative_humidity_pct": 99.6,
+      "potential_temperature_k": 272.27,
+      "equivalent_potential_temperature_k": 279.08,
+      "wind_speed_ms": 4.6,
+      "wind_direction_deg": 67.0
+    },
+    {
+      "pressure_hpa": 923.3,
+      "height_m": 956.0,
+      "temperature_c": -6.97,
+      "dewpoint_c": -7.02,
+      "relative_humidity_pct": 99.6,
+      "potential_temperature_k": 272.32,
+      "equivalent_potential_temperature_k": 279.12,
+      "wind_speed_ms": 4.7,
+      "wind_direction_deg": 67.0
+    },
+    {
+      "pressure_hpa": 922.3,
+      "height_m": 964.0,
+      "temperature_c": -7.01,
+      "dewpoint_c": -7.06,
+      "relative_humidity_pct": 99.6,
+      "potential_temperature_k": 272.36,
+      "equivalent_potential_temperature_k": 279.15,
+      "wind_speed_ms": 4.8,
+      "wind_direction_deg": 68.0
+    },
+    {
+      "pressure_hpa": 921.4,
+      "height_m": 972.0,
+      "temperature_c": -7.1,
+      "dewpoint_c": -7.15,
+      "relative_humidity_pct": 99.6,
+      "potential_temperature_k": 272.35,
+      "equivalent_potential_temperature_k": 279.1,
+      "wind_speed_ms": 5.0,
+      "wind_direction_deg": 69.0
+    },
+    {
+      "pressure_hpa": 920.4,
+      "height_m": 980.0,
+      "temperature_c": -7.13,
+      "dewpoint_c": -7.17,
+      "relative_humidity_pct": 99.7,
+      "potential_temperature_k": 272.4,
+      "equivalent_potential_temperature_k": 279.15,
+      "wind_speed_ms": 5.3,
+      "wind_direction_deg": 70.0
+    },
+    {
+      "pressure_hpa": 919.2,
+      "height_m": 990.0,
+      "temperature_c": -7.2,
+      "dewpoint_c": -7.24,
+      "relative_humidity_pct": 99.7,
+      "potential_temperature_k": 272.43,
+      "equivalent_potential_temperature_k": 279.15,
+      "wind_speed_ms": 5.5,
+      "wind_direction_deg": 70.0
+    },
+    {
+      "pressure_hpa": 918.2,
+      "height_m": 999.0,
+      "temperature_c": -7.29,
+      "dewpoint_c": -7.34,
+      "relative_humidity_pct": 99.6,
+      "potential_temperature_k": 272.42,
+      "equivalent_potential_temperature_k": 279.1,
+      "wind_speed_ms": 5.7,
+      "wind_direction_deg": 69.0
+    },
+    {
+      "pressure_hpa": 917.3,
+      "height_m": 1007.0,
+      "temperature_c": -7.33,
+      "dewpoint_c": -7.39,
+      "relative_humidity_pct": 99.5,
+      "potential_temperature_k": 272.46,
+      "equivalent_potential_temperature_k": 279.12,
+      "wind_speed_ms": 5.9,
+      "wind_direction_deg": 68.0
+    },
+    {
+      "pressure_hpa": 916.4,
+      "height_m": 1014.0,
+      "temperature_c": -7.38,
+      "dewpoint_c": -7.44,
+      "relative_humidity_pct": 99.5,
+      "potential_temperature_k": 272.48,
+      "equivalent_potential_temperature_k": 279.13,
+      "wind_speed_ms": 6.0,
+      "wind_direction_deg": 67.0
+    },
+    {
+      "pressure_hpa": 915.3,
+      "height_m": 1023.0,
+      "temperature_c": -7.52,
+      "dewpoint_c": -7.58,
+      "relative_humidity_pct": 99.5,
+      "potential_temperature_k": 272.43,
+      "equivalent_potential_temperature_k": 279.02,
+      "wind_speed_ms": 6.1,
+      "wind_direction_deg": 66.0
+    },
+    {
+      "pressure_hpa": 914.5,
+      "height_m": 1030.0,
+      "temperature_c": -7.56,
+      "dewpoint_c": -7.63,
+      "relative_humidity_pct": 99.5,
+      "potential_temperature_k": 272.46,
+      "equivalent_potential_temperature_k": 279.03,
+      "wind_speed_ms": 6.1,
+      "wind_direction_deg": 65.0
+    },
+    {
+      "pressure_hpa": 913.4,
+      "height_m": 1040.0,
+      "temperature_c": -7.65,
+      "dewpoint_c": -7.73,
+      "relative_humidity_pct": 99.4,
+      "potential_temperature_k": 272.46,
+      "equivalent_potential_temperature_k": 278.99,
+      "wind_speed_ms": 6.2,
+      "wind_direction_deg": 64.0
+    },
+    {
+      "pressure_hpa": 912.5,
+      "height_m": 1047.0,
+      "temperature_c": -7.72,
+      "dewpoint_c": -7.81,
+      "relative_humidity_pct": 99.3,
+      "potential_temperature_k": 272.47,
+      "equivalent_potential_temperature_k": 278.96,
+      "wind_speed_ms": 6.3,
+      "wind_direction_deg": 63.0
+    },
+    {
+      "pressure_hpa": 911.5,
+      "height_m": 1056.0,
+      "temperature_c": -7.79,
+      "dewpoint_c": -7.89,
+      "relative_humidity_pct": 99.2,
+      "potential_temperature_k": 272.48,
+      "equivalent_potential_temperature_k": 278.94,
+      "wind_speed_ms": 6.5,
+      "wind_direction_deg": 63.0
+    },
+    {
+      "pressure_hpa": 910.5,
+      "height_m": 1065.0,
+      "temperature_c": -7.86,
+      "dewpoint_c": -7.96,
+      "relative_humidity_pct": 99.2,
+      "potential_temperature_k": 272.49,
+      "equivalent_potential_temperature_k": 278.93,
+      "wind_speed_ms": 6.8,
+      "wind_direction_deg": 62.0
+    },
+    {
+      "pressure_hpa": 909.4,
+      "height_m": 1074.0,
+      "temperature_c": -7.97,
+      "dewpoint_c": -8.08,
+      "relative_humidity_pct": 99.1,
+      "potential_temperature_k": 272.47,
+      "equivalent_potential_temperature_k": 278.86,
+      "wind_speed_ms": 7.1,
+      "wind_direction_deg": 62.0
+    },
+    {
+      "pressure_hpa": 908.7,
+      "height_m": 1080.0,
+      "temperature_c": -8.04,
+      "dewpoint_c": -8.11,
+      "relative_humidity_pct": 99.5,
+      "potential_temperature_k": 272.46,
+      "equivalent_potential_temperature_k": 278.84,
+      "wind_speed_ms": 7.4,
+      "wind_direction_deg": 61.0
+    },
+    {
+      "pressure_hpa": 907.9,
+      "height_m": 1087.0,
+      "temperature_c": -7.86,
+      "dewpoint_c": -7.88,
+      "relative_humidity_pct": 99.8,
+      "potential_temperature_k": 272.72,
+      "equivalent_potential_temperature_k": 279.22,
+      "wind_speed_ms": 7.6,
+      "wind_direction_deg": 60.0
+    },
+    {
+      "pressure_hpa": 907.0,
+      "height_m": 1094.0,
+      "temperature_c": -7.65,
+      "dewpoint_c": -7.66,
+      "relative_humidity_pct": 99.9,
+      "potential_temperature_k": 273.01,
+      "equivalent_potential_temperature_k": 279.63,
+      "wind_speed_ms": 7.9,
+      "wind_direction_deg": 60.0
+    },
+    {
+      "pressure_hpa": 906.2,
+      "height_m": 1101.0,
+      "temperature_c": -7.38,
+      "dewpoint_c": -7.38,
+      "relative_humidity_pct": 100.0,
+      "potential_temperature_k": 273.36,
+      "equivalent_potential_temperature_k": 280.13,
+      "wind_speed_ms": 8.2,
+      "wind_direction_deg": 59.0
+    },
+    {
+      "pressure_hpa": 905.2,
+      "height_m": 1110.0,
+      "temperature_c": -7.22,
+      "dewpoint_c": -7.22,
+      "relative_humidity_pct": 100.0,
+      "potential_temperature_k": 273.61,
+      "equivalent_potential_temperature_k": 280.48,
+      "wind_speed_ms": 8.4,
+      "wind_direction_deg": 59.0
+    },
+    {
+      "pressure_hpa": 904.3,
+      "height_m": 1118.0,
+      "temperature_c": -6.58,
+      "dewpoint_c": -6.58,
+      "relative_humidity_pct": 100.0,
+      "potential_temperature_k": 274.34,
+      "equivalent_potential_temperature_k": 281.57,
+      "wind_speed_ms": 8.7,
+      "wind_direction_deg": 58.0
+    },
+    {
+      "pressure_hpa": 903.5,
+      "height_m": 1125.0,
+      "temperature_c": -5.83,
+      "dewpoint_c": -5.83,
+      "relative_humidity_pct": 100.0,
+      "potential_temperature_k": 275.18,
+      "equivalent_potential_temperature_k": 282.86,
+      "wind_speed_ms": 9.1,
+      "wind_direction_deg": 57.0
+    },
+    {
+      "pressure_hpa": 902.5,
+      "height_m": 1134.0,
+      "temperature_c": -4.77,
+      "dewpoint_c": -4.77,
+      "relative_humidity_pct": 100.0,
+      "potential_temperature_k": 276.36,
+      "equivalent_potential_temperature_k": 284.7,
+      "wind_speed_ms": 9.4,
+      "wind_direction_deg": 57.0
+    },
+    {
+      "pressure_hpa": 901.3,
+      "height_m": 1144.0,
+      "temperature_c": -4.52,
+      "dewpoint_c": -4.52,
+      "relative_humidity_pct": 100.0,
+      "potential_temperature_k": 276.73,
+      "equivalent_potential_temperature_k": 285.24,
+      "wind_speed_ms": 9.8,
+      "wind_direction_deg": 56.0
+    },
+    {
+      "pressure_hpa": 900.4,
+      "height_m": 1151.0,
+      "temperature_c": -4.2,
+      "dewpoint_c": -4.2,
+      "relative_humidity_pct": 100.0,
+      "potential_temperature_k": 277.13,
+      "equivalent_potential_temperature_k": 285.87,
+      "wind_speed_ms": 10.1,
+      "wind_direction_deg": 55.0
+    },
+    {
+      "pressure_hpa": 899.6,
+      "height_m": 1159.0,
+      "temperature_c": -3.71,
+      "dewpoint_c": -3.71,
+      "relative_humidity_pct": 100.0,
+      "potential_temperature_k": 277.71,
+      "equivalent_potential_temperature_k": 286.78,
+      "wind_speed_ms": 10.4,
+      "wind_direction_deg": 55.0
+    },
+    {
+      "pressure_hpa": 898.3,
+      "height_m": 1170.0,
+      "temperature_c": -3.33,
+      "dewpoint_c": -3.33,
+      "relative_humidity_pct": 100.0,
+      "potential_temperature_k": 278.22,
+      "equivalent_potential_temperature_k": 287.57,
+      "wind_speed_ms": 10.7,
+      "wind_direction_deg": 54.0
+    },
+    {
+      "pressure_hpa": 896.6,
+      "height_m": 1185.0,
+      "temperature_c": -2.63,
+      "dewpoint_c": -2.63,
+      "relative_humidity_pct": 100.0,
+      "potential_temperature_k": 279.09,
+      "equivalent_potential_temperature_k": 288.98,
+      "wind_speed_ms": 10.9,
+      "wind_direction_deg": 54.0
+    },
+    {
+      "pressure_hpa": 895.3,
+      "height_m": 1197.0,
+      "temperature_c": -2.45,
+      "dewpoint_c": -2.45,
+      "relative_humidity_pct": 100.0,
+      "potential_temperature_k": 279.39,
+      "equivalent_potential_temperature_k": 289.44,
+      "wind_speed_ms": 11.2,
+      "wind_direction_deg": 54.0
+    },
+    {
+      "pressure_hpa": 894.4,
+      "height_m": 1205.0,
+      "temperature_c": -2.36,
+      "dewpoint_c": -2.36,
+      "relative_humidity_pct": 100.0,
+      "potential_temperature_k": 279.56,
+      "equivalent_potential_temperature_k": 289.69,
+      "wind_speed_ms": 11.5,
+      "wind_direction_deg": 53.0
+    },
+    {
+      "pressure_hpa": 892.6,
+      "height_m": 1221.0,
+      "temperature_c": -2.43,
+      "dewpoint_c": -2.43,
+      "relative_humidity_pct": 100.0,
+      "potential_temperature_k": 279.65,
+      "equivalent_potential_temperature_k": 289.75,
+      "wind_speed_ms": 11.7,
+      "wind_direction_deg": 53.0
+    },
+    {
+      "pressure_hpa": 891.4,
+      "height_m": 1231.0,
+      "temperature_c": -2.29,
+      "dewpoint_c": -2.29,
+      "relative_humidity_pct": 100.0,
+      "potential_temperature_k": 279.9,
+      "equivalent_potential_temperature_k": 290.13,
+      "wind_speed_ms": 12.0,
+      "wind_direction_deg": 52.0
+    },
+    {
+      "pressure_hpa": 890.3,
+      "height_m": 1241.0,
+      "temperature_c": -2.09,
+      "dewpoint_c": -2.16,
+      "relative_humidity_pct": 99.5,
+      "potential_temperature_k": 280.21,
+      "equivalent_potential_temperature_k": 290.56,
+      "wind_speed_ms": 12.3,
+      "wind_direction_deg": 52.0
+    },
+    {
+      "pressure_hpa": 889.2,
+      "height_m": 1251.0,
+      "temperature_c": -2.07,
+      "dewpoint_c": -3.06,
+      "relative_humidity_pct": 92.9,
+      "potential_temperature_k": 280.33,
+      "equivalent_potential_temperature_k": 290.05,
+      "wind_speed_ms": 12.6,
+      "wind_direction_deg": 52.0
+    },
+    {
+      "pressure_hpa": 888.3,
+      "height_m": 1259.0,
+      "temperature_c": -2.11,
+      "dewpoint_c": -3.55,
+      "relative_humidity_pct": 89.8,
+      "potential_temperature_k": 280.37,
+      "equivalent_potential_temperature_k": 289.77,
+      "wind_speed_ms": 12.8,
+      "wind_direction_deg": 51.0
+    },
+    {
+      "pressure_hpa": 887.4,
+      "height_m": 1268.0,
+      "temperature_c": -2.14,
+      "dewpoint_c": -3.8,
+      "relative_humidity_pct": 88.4,
+      "potential_temperature_k": 280.42,
+      "equivalent_potential_temperature_k": 289.67,
+      "wind_speed_ms": 12.9,
+      "wind_direction_deg": 51.0
+    },
+    {
+      "pressure_hpa": 886.5,
+      "height_m": 1275.0,
+      "temperature_c": -2.14,
+      "dewpoint_c": -3.88,
+      "relative_humidity_pct": 87.8,
+      "potential_temperature_k": 280.5,
+      "equivalent_potential_temperature_k": 289.71,
+      "wind_speed_ms": 13.1,
+      "wind_direction_deg": 50.0
+    },
+    {
+      "pressure_hpa": 885.5,
+      "height_m": 1284.0,
+      "temperature_c": -2.2,
+      "dewpoint_c": -4.07,
+      "relative_humidity_pct": 87.0,
+      "potential_temperature_k": 280.53,
+      "equivalent_potential_temperature_k": 289.62,
+      "wind_speed_ms": 13.3,
+      "wind_direction_deg": 50.0
+    },
+    {
+      "pressure_hpa": 884.4,
+      "height_m": 1294.0,
+      "temperature_c": -2.18,
+      "dewpoint_c": -4.23,
+      "relative_humidity_pct": 85.8,
+      "potential_temperature_k": 280.65,
+      "equivalent_potential_temperature_k": 289.66,
+      "wind_speed_ms": 13.5,
+      "wind_direction_deg": 50.0
+    },
+    {
+      "pressure_hpa": 883.1,
+      "height_m": 1306.0,
+      "temperature_c": -2.16,
+      "dewpoint_c": -4.23,
+      "relative_humidity_pct": 85.7,
+      "potential_temperature_k": 280.79,
+      "equivalent_potential_temperature_k": 289.81,
+      "wind_speed_ms": 13.6,
+      "wind_direction_deg": 49.0
+    },
+    {
+      "pressure_hpa": 881.7,
+      "height_m": 1318.0,
+      "temperature_c": -2.18,
+      "dewpoint_c": -4.4,
+      "relative_humidity_pct": 84.7,
+      "potential_temperature_k": 280.89,
+      "equivalent_potential_temperature_k": 289.83,
+      "wind_speed_ms": 13.7,
+      "wind_direction_deg": 49.0
+    },
+    {
+      "pressure_hpa": 880.6,
+      "height_m": 1328.0,
+      "temperature_c": -2.25,
+      "dewpoint_c": -4.36,
+      "relative_humidity_pct": 85.4,
+      "potential_temperature_k": 280.92,
+      "equivalent_potential_temperature_k": 289.89,
+      "wind_speed_ms": 13.8,
+      "wind_direction_deg": 49.0
+    },
+    {
+      "pressure_hpa": 879.2,
+      "height_m": 1341.0,
+      "temperature_c": -2.25,
+      "dewpoint_c": -4.56,
+      "relative_humidity_pct": 84.1,
+      "potential_temperature_k": 281.05,
+      "equivalent_potential_temperature_k": 289.91,
+      "wind_speed_ms": 14.0,
+      "wind_direction_deg": 49.0
+    },
+    {
+      "pressure_hpa": 877.9,
+      "height_m": 1352.0,
+      "temperature_c": -2.36,
+      "dewpoint_c": -4.68,
+      "relative_humidity_pct": 84.1,
+      "potential_temperature_k": 281.05,
+      "equivalent_potential_temperature_k": 289.85,
+      "wind_speed_ms": 14.1,
+      "wind_direction_deg": 48.0
+    },
+    {
+      "pressure_hpa": 876.7,
+      "height_m": 1364.0,
+      "temperature_c": -2.41,
+      "dewpoint_c": -4.86,
+      "relative_humidity_pct": 83.2,
+      "potential_temperature_k": 281.11,
+      "equivalent_potential_temperature_k": 289.81,
+      "wind_speed_ms": 14.2,
+      "wind_direction_deg": 48.0
+    },
+    {
+      "pressure_hpa": 875.4,
+      "height_m": 1375.0,
+      "temperature_c": -2.45,
+      "dewpoint_c": -4.9,
+      "relative_humidity_pct": 83.2,
+      "potential_temperature_k": 281.19,
+      "equivalent_potential_temperature_k": 289.88,
+      "wind_speed_ms": 14.5,
+      "wind_direction_deg": 47.0
+    },
+    {
+      "pressure_hpa": 874.4,
+      "height_m": 1384.0,
+      "temperature_c": -2.43,
+      "dewpoint_c": -4.91,
+      "relative_humidity_pct": 83.1,
+      "potential_temperature_k": 281.3,
+      "equivalent_potential_temperature_k": 290.0,
+      "wind_speed_ms": 14.7,
+      "wind_direction_deg": 47.0
+    },
+    {
+      "pressure_hpa": 873.3,
+      "height_m": 1395.0,
+      "temperature_c": -2.5,
+      "dewpoint_c": -4.94,
+      "relative_humidity_pct": 83.3,
+      "potential_temperature_k": 281.33,
+      "equivalent_potential_temperature_k": 290.02,
+      "wind_speed_ms": 14.9,
+      "wind_direction_deg": 46.0
+    },
+    {
+      "pressure_hpa": 872.1,
+      "height_m": 1406.0,
+      "temperature_c": -2.54,
+      "dewpoint_c": -4.98,
+      "relative_humidity_pct": 83.3,
+      "potential_temperature_k": 281.4,
+      "equivalent_potential_temperature_k": 290.08,
+      "wind_speed_ms": 15.1,
+      "wind_direction_deg": 46.0
+    },
+    {
+      "pressure_hpa": 871.0,
+      "height_m": 1415.0,
+      "temperature_c": -2.59,
+      "dewpoint_c": -5.01,
+      "relative_humidity_pct": 83.4,
+      "potential_temperature_k": 281.45,
+      "equivalent_potential_temperature_k": 290.12,
+      "wind_speed_ms": 15.3,
+      "wind_direction_deg": 46.0
+    },
+    {
+      "pressure_hpa": 869.6,
+      "height_m": 1428.0,
+      "temperature_c": -2.65,
+      "dewpoint_c": -5.06,
+      "relative_humidity_pct": 83.5,
+      "potential_temperature_k": 281.52,
+      "equivalent_potential_temperature_k": 290.17,
+      "wind_speed_ms": 15.4,
+      "wind_direction_deg": 46.0
+    },
+    {
+      "pressure_hpa": 868.6,
+      "height_m": 1437.0,
+      "temperature_c": -2.72,
+      "dewpoint_c": -5.11,
+      "relative_humidity_pct": 83.6,
+      "potential_temperature_k": 281.54,
+      "equivalent_potential_temperature_k": 290.17,
+      "wind_speed_ms": 15.6,
+      "wind_direction_deg": 46.0
+    },
+    {
+      "pressure_hpa": 867.3,
+      "height_m": 1449.0,
+      "temperature_c": -2.81,
+      "dewpoint_c": -5.15,
+      "relative_humidity_pct": 83.9,
+      "potential_temperature_k": 281.56,
+      "equivalent_potential_temperature_k": 290.19,
+      "wind_speed_ms": 15.7,
+      "wind_direction_deg": 46.0
+    },
+    {
+      "pressure_hpa": 865.8,
+      "height_m": 1463.0,
+      "temperature_c": -2.81,
+      "dewpoint_c": -5.12,
+      "relative_humidity_pct": 84.1,
+      "potential_temperature_k": 281.7,
+      "equivalent_potential_temperature_k": 290.36,
+      "wind_speed_ms": 15.8,
+      "wind_direction_deg": 46.0
+    },
+    {
+      "pressure_hpa": 864.2,
+      "height_m": 1477.0,
+      "temperature_c": -2.9,
+      "dewpoint_c": -5.25,
+      "relative_humidity_pct": 83.8,
+      "potential_temperature_k": 281.76,
+      "equivalent_potential_temperature_k": 290.35,
+      "wind_speed_ms": 15.9,
+      "wind_direction_deg": 46.0
+    },
+    {
+      "pressure_hpa": 862.8,
+      "height_m": 1490.0,
+      "temperature_c": -2.95,
+      "dewpoint_c": -5.27,
+      "relative_humidity_pct": 84.0,
+      "potential_temperature_k": 281.84,
+      "equivalent_potential_temperature_k": 290.44,
+      "wind_speed_ms": 16.0,
+      "wind_direction_deg": 46.0
+    },
+    {
+      "pressure_hpa": 861.7,
+      "height_m": 1500.0,
+      "temperature_c": -2.97,
+      "dewpoint_c": -5.33,
+      "relative_humidity_pct": 83.7,
+      "potential_temperature_k": 281.92,
+      "equivalent_potential_temperature_k": 290.49,
+      "wind_speed_ms": 15.9,
+      "wind_direction_deg": 46.0
+    },
+    {
+      "pressure_hpa": 860.7,
+      "height_m": 1510.0,
+      "temperature_c": -2.99,
+      "dewpoint_c": -5.4,
+      "relative_humidity_pct": 83.4,
+      "potential_temperature_k": 281.99,
+      "equivalent_potential_temperature_k": 290.54,
+      "wind_speed_ms": 15.8,
+      "wind_direction_deg": 46.0
+    },
+    {
+      "pressure_hpa": 859.9,
+      "height_m": 1517.0,
+      "temperature_c": -2.97,
+      "dewpoint_c": -5.52,
+      "relative_humidity_pct": 82.5,
+      "potential_temperature_k": 282.09,
+      "equivalent_potential_temperature_k": 290.57,
+      "wind_speed_ms": 15.9,
+      "wind_direction_deg": 46.0
+    },
+    {
+      "pressure_hpa": 858.6,
+      "height_m": 1529.0,
+      "temperature_c": -2.95,
+      "dewpoint_c": -5.46,
+      "relative_humidity_pct": 82.8,
+      "potential_temperature_k": 282.23,
+      "equivalent_potential_temperature_k": 290.77,
+      "wind_speed_ms": 15.8,
+      "wind_direction_deg": 46.0
+    },
+    {
+      "pressure_hpa": 857.4,
+      "height_m": 1540.0,
+      "temperature_c": -2.9,
+      "dewpoint_c": -5.62,
+      "relative_humidity_pct": 81.5,
+      "potential_temperature_k": 282.39,
+      "equivalent_potential_temperature_k": 290.85,
+      "wind_speed_ms": 15.8,
+      "wind_direction_deg": 46.0
+    },
+    {
+      "pressure_hpa": 855.9,
+      "height_m": 1553.0,
+      "temperature_c": -2.86,
+      "dewpoint_c": -5.7,
+      "relative_humidity_pct": 80.8,
+      "potential_temperature_k": 282.58,
+      "equivalent_potential_temperature_k": 291.01,
+      "wind_speed_ms": 15.7,
+      "wind_direction_deg": 47.0
+    },
+    {
+      "pressure_hpa": 854.9,
+      "height_m": 1564.0,
+      "temperature_c": -2.99,
+      "dewpoint_c": -5.8,
+      "relative_humidity_pct": 80.9,
+      "potential_temperature_k": 282.54,
+      "equivalent_potential_temperature_k": 290.91,
+      "wind_speed_ms": 15.7,
+      "wind_direction_deg": 47.0
+    },
+    {
+      "pressure_hpa": 853.6,
+      "height_m": 1575.0,
+      "temperature_c": -2.97,
+      "dewpoint_c": -5.93,
+      "relative_humidity_pct": 80.0,
+      "potential_temperature_k": 282.68,
+      "equivalent_potential_temperature_k": 290.99,
+      "wind_speed_ms": 15.7,
+      "wind_direction_deg": 47.0
+    },
+    {
+      "pressure_hpa": 852.0,
+      "height_m": 1590.0,
+      "temperature_c": -3.08,
+      "dewpoint_c": -6.13,
+      "relative_humidity_pct": 79.4,
+      "potential_temperature_k": 282.72,
+      "equivalent_potential_temperature_k": 290.93,
+      "wind_speed_ms": 15.8,
+      "wind_direction_deg": 47.0
+    },
+    {
+      "pressure_hpa": 850.8,
+      "height_m": 1601.0,
+      "temperature_c": -3.13,
+      "dewpoint_c": -6.28,
+      "relative_humidity_pct": 78.8,
+      "potential_temperature_k": 282.78,
+      "equivalent_potential_temperature_k": 290.91,
+      "wind_speed_ms": 15.8,
+      "wind_direction_deg": 46.0
+    },
+    {
+      "pressure_hpa": 850.0,
+      "height_m": 1609.0,
+      "temperature_c": -3.22,
+      "dewpoint_c": -6.39,
+      "relative_humidity_pct": 78.7,
+      "potential_temperature_k": 282.76,
+      "equivalent_potential_temperature_k": 290.83,
+      "wind_speed_ms": 15.9,
+      "wind_direction_deg": 46.0
+    },
+    {
+      "pressure_hpa": 848.7,
+      "height_m": 1621.0,
+      "temperature_c": -3.28,
+      "dewpoint_c": -6.54,
+      "relative_humidity_pct": 78.1,
+      "potential_temperature_k": 282.82,
+      "equivalent_potential_temperature_k": 290.82,
+      "wind_speed_ms": 16.0,
+      "wind_direction_deg": 45.0
+    },
+    {
+      "pressure_hpa": 847.6,
+      "height_m": 1631.0,
+      "temperature_c": -3.3,
+      "dewpoint_c": -6.52,
+      "relative_humidity_pct": 78.4,
+      "potential_temperature_k": 282.9,
+      "equivalent_potential_temperature_k": 290.93,
+      "wind_speed_ms": 16.0,
+      "wind_direction_deg": 45.0
+    },
+    {
+      "pressure_hpa": 846.2,
+      "height_m": 1644.0,
+      "temperature_c": -3.33,
+      "dewpoint_c": -6.36,
+      "relative_humidity_pct": 79.5,
+      "potential_temperature_k": 283.01,
+      "equivalent_potential_temperature_k": 291.14,
+      "wind_speed_ms": 16.0,
+      "wind_direction_deg": 45.0
+    },
+    {
+      "pressure_hpa": 844.9,
+      "height_m": 1656.0,
+      "temperature_c": -3.37,
+      "dewpoint_c": -6.52,
+      "relative_humidity_pct": 78.8,
+      "potential_temperature_k": 283.09,
+      "equivalent_potential_temperature_k": 291.15,
+      "wind_speed_ms": 16.0,
+      "wind_direction_deg": 46.0
+    },
+    {
+      "pressure_hpa": 843.9,
+      "height_m": 1665.0,
+      "temperature_c": -3.39,
+      "dewpoint_c": -6.54,
+      "relative_humidity_pct": 78.8,
+      "potential_temperature_k": 283.16,
+      "equivalent_potential_temperature_k": 291.22,
+      "wind_speed_ms": 16.0,
+      "wind_direction_deg": 46.0
+    },
+    {
+      "pressure_hpa": 842.7,
+      "height_m": 1676.0,
+      "temperature_c": -3.51,
+      "dewpoint_c": -6.65,
+      "relative_humidity_pct": 78.8,
+      "potential_temperature_k": 283.15,
+      "equivalent_potential_temperature_k": 291.16,
+      "wind_speed_ms": 16.0,
+      "wind_direction_deg": 46.0
+    },
+    {
+      "pressure_hpa": 841.8,
+      "height_m": 1685.0,
+      "temperature_c": -3.44,
+      "dewpoint_c": -6.88,
+      "relative_humidity_pct": 77.0,
+      "potential_temperature_k": 283.31,
+      "equivalent_potential_temperature_k": 291.2,
+      "wind_speed_ms": 16.0,
+      "wind_direction_deg": 46.0
+    },
+    {
+      "pressure_hpa": 840.9,
+      "height_m": 1693.0,
+      "temperature_c": -3.57,
+      "dewpoint_c": -6.78,
+      "relative_humidity_pct": 78.4,
+      "potential_temperature_k": 283.26,
+      "equivalent_potential_temperature_k": 291.21,
+      "wind_speed_ms": 15.9,
+      "wind_direction_deg": 46.0
+    },
+    {
+      "pressure_hpa": 840.0,
+      "height_m": 1702.0,
+      "temperature_c": -3.53,
+      "dewpoint_c": -6.95,
+      "relative_humidity_pct": 77.1,
+      "potential_temperature_k": 283.39,
+      "equivalent_potential_temperature_k": 291.25,
+      "wind_speed_ms": 15.8,
+      "wind_direction_deg": 46.0
+    },
+    {
+      "pressure_hpa": 838.8,
+      "height_m": 1713.0,
+      "temperature_c": -3.6,
+      "dewpoint_c": -7.11,
+      "relative_humidity_pct": 76.6,
+      "potential_temperature_k": 283.43,
+      "equivalent_potential_temperature_k": 291.22,
+      "wind_speed_ms": 15.7,
+      "wind_direction_deg": 45.0
+    },
+    {
+      "pressure_hpa": 837.6,
+      "height_m": 1725.0,
+      "temperature_c": -3.6,
+      "dewpoint_c": -7.34,
+      "relative_humidity_pct": 75.3,
+      "potential_temperature_k": 283.55,
+      "equivalent_potential_temperature_k": 291.22,
+      "wind_speed_ms": 15.6,
+      "wind_direction_deg": 45.0
+    },
+    {
+      "pressure_hpa": 836.3,
+      "height_m": 1737.0,
+      "temperature_c": -3.57,
+      "dewpoint_c": -7.48,
+      "relative_humidity_pct": 74.3,
+      "potential_temperature_k": 283.71,
+      "equivalent_potential_temperature_k": 291.31,
+      "wind_speed_ms": 15.5,
+      "wind_direction_deg": 44.0
+    },
+    {
+      "pressure_hpa": 835.1,
+      "height_m": 1749.0,
+      "temperature_c": -3.66,
+      "dewpoint_c": -7.7,
+      "relative_humidity_pct": 73.5,
+      "potential_temperature_k": 283.73,
+      "equivalent_potential_temperature_k": 291.22,
+      "wind_speed_ms": 15.5,
+      "wind_direction_deg": 44.0
+    },
+    {
+      "pressure_hpa": 834.1,
+      "height_m": 1758.0,
+      "temperature_c": -3.62,
+      "dewpoint_c": -7.86,
+      "relative_humidity_pct": 72.4,
+      "potential_temperature_k": 283.87,
+      "equivalent_potential_temperature_k": 291.29,
+      "wind_speed_ms": 15.5,
+      "wind_direction_deg": 44.0
+    },
+    {
+      "pressure_hpa": 833.1,
+      "height_m": 1767.0,
+      "temperature_c": -3.62,
+      "dewpoint_c": -8.04,
+      "relative_humidity_pct": 71.4,
+      "potential_temperature_k": 283.97,
+      "equivalent_potential_temperature_k": 291.3,
+      "wind_speed_ms": 15.5,
+      "wind_direction_deg": 44.0
+    },
+    {
+      "pressure_hpa": 831.7,
+      "height_m": 1781.0,
+      "temperature_c": -3.64,
+      "dewpoint_c": -7.86,
+      "relative_humidity_pct": 72.5,
+      "potential_temperature_k": 284.08,
+      "equivalent_potential_temperature_k": 291.53,
+      "wind_speed_ms": 15.6,
+      "wind_direction_deg": 45.0
+    },
+    {
+      "pressure_hpa": 830.2,
+      "height_m": 1795.0,
+      "temperature_c": -3.71,
+      "dewpoint_c": -8.08,
+      "relative_humidity_pct": 71.6,
+      "potential_temperature_k": 284.15,
+      "equivalent_potential_temperature_k": 291.49,
+      "wind_speed_ms": 15.6,
+      "wind_direction_deg": 45.0
+    },
+    {
+      "pressure_hpa": 829.1,
+      "height_m": 1806.0,
+      "temperature_c": -3.73,
+      "dewpoint_c": -8.29,
+      "relative_humidity_pct": 70.6,
+      "potential_temperature_k": 284.24,
+      "equivalent_potential_temperature_k": 291.48,
+      "wind_speed_ms": 15.7,
+      "wind_direction_deg": 46.0
+    },
+    {
+      "pressure_hpa": 828.0,
+      "height_m": 1816.0,
+      "temperature_c": -3.04,
+      "dewpoint_c": -7.82,
+      "relative_humidity_pct": 69.5,
+      "potential_temperature_k": 285.08,
+      "equivalent_potential_temperature_k": 292.61,
+      "wind_speed_ms": 15.8,
+      "wind_direction_deg": 46.0
+    }
+  ],
+  "source": "DWD Open Data BUFR",
+  "source_file": "Z__C_EDZW_20261206233800_bda01,temp_bufr_999999_999999__MW_477.bin",
+  "retrieved_at": "2026-12-07T00:28:03.962440Z",
+  "processed_at": "2026-12-07T00:28:15.028614Z",
+  "term": "00",
+  "nominal_date": "2026-12-07",
+  "sounding_classification": {
+    "kind": "regular",
+    "term": "00",
+    "nominal_date": "2026-12-07",
+    "launch_offset_minutes": 0.0
+  },
+  "sounding_id": "20261207_00",
+  "parameters": {
+    "standard_levels": {
+      "t850": {
+        "value": -3.22,
+        "method": "measured",
+        "pressure_hpa": 850.0
+      },
+      "td850": {
+        "value": -6.39,
+        "method": "measured",
+        "pressure_hpa": 850.0
+      },
+      "rh850": {
+        "value": 78.7,
+        "method": "measured",
+        "pressure_hpa": 850.0
+      },
+      "t700": null,
+      "td700": null,
+      "rh700": null,
+      "t500": null,
+      "td500": null,
+      "rh500": null
+    },
+    "metpy": {
+      "qc": {
+        "cape_corrections": []
+      },
+      "pwat_mm": 4.85,
+      "moisture_transport": {
+        "humidity_profile": {
+          "surface": {
+            "pressure_hpa": 1003.5,
+            "height_m": 299.0,
+            "specific_humidity_gkg": 2.62,
+            "mixing_ratio_gkg": 2.62,
+            "method": "lowest_common_profile_level"
+          },
+          "925": {
+            "pressure_hpa": 925.0,
+            "specific_humidity_gkg": 2.45,
+            "mixing_ratio_gkg": 2.45,
+            "method": "measured"
+          },
+          "850": {
+            "pressure_hpa": 850.0,
+            "specific_humidity_gkg": 2.78,
+            "mixing_ratio_gkg": 2.79,
+            "method": "measured"
+          },
+          "700": null,
+          "surface_to_925": {
+            "delta_q_925_minus_surface_gkg": -0.17,
+            "delta_mixing_ratio_925_minus_surface_gkg": -0.17
+          }
+        },
+        "point_moisture_transport": {
+          "925": {
+            "pressure_hpa": 925.0,
+            "specific_humidity_gkg": 2.45,
+            "wind_speed_ms": 4.4,
+            "wind_u_ms": -4.05,
+            "wind_v_ms": -1.72,
+            "qv_magnitude_kgkg_ms": 0.01077,
+            "qv_u_kgkg_ms": -0.00991,
+            "qv_v_kgkg_ms": -0.00421,
+            "qv_magnitude_gkg_ms": 10.77,
+            "qv_u_gkg_ms": -9.91,
+            "qv_v_gkg_ms": -4.21,
+            "transport_to_direction_deg": 247.0,
+            "method": "measured"
+          },
+          "850": {
+            "pressure_hpa": 850.0,
+            "specific_humidity_gkg": 2.78,
+            "wind_speed_ms": 15.9,
+            "wind_u_ms": -11.44,
+            "wind_v_ms": -11.05,
+            "qv_magnitude_kgkg_ms": 0.04419,
+            "qv_u_kgkg_ms": -0.03179,
+            "qv_v_kgkg_ms": -0.0307,
+            "qv_magnitude_gkg_ms": 44.19,
+            "qv_u_gkg_ms": -31.79,
+            "qv_v_gkg_ms": -30.7,
+            "transport_to_direction_deg": 226.0,
+            "method": "measured"
+          }
+        },
+        "moisture_transport_850": {
+          "pressure_hpa": 850.0,
+          "specific_humidity_gkg": 2.78,
+          "wind_speed_ms": 15.9,
+          "wind_u_ms": -11.44,
+          "wind_v_ms": -11.05,
+          "qv_magnitude_kgkg_ms": 0.04419,
+          "qv_u_kgkg_ms": -0.03179,
+          "qv_v_kgkg_ms": -0.0307,
+          "qv_magnitude_gkg_ms": 44.19,
+          "qv_u_gkg_ms": -31.79,
+          "qv_v_gkg_ms": -30.7,
+          "transport_to_direction_deg": 226.0,
+          "method": "measured"
+        },
+        "ivt": {
+          "available": false,
+          "reason": "layer boundary unavailable",
+          "bottom_pressure_hpa": 1003.5,
+          "top_pressure_hpa": 300.0
+        },
+        "layer_ivt": {
+          "surface_850": {
+            "available": true,
+            "bottom_pressure_hpa": 1003.5,
+            "top_pressure_hpa": 850.0,
+            "magnitude_kg_m1_s1": 30.7,
+            "u_kg_m1_s1": -26.5,
+            "v_kg_m1_s1": -15.4,
+            "transport_to_direction_deg": 239.9,
+            "sample_count": 130,
+            "max_pressure_gap_hpa": 3.9,
+            "integration": "pressure_coordinate_trapezoidal",
+            "formula": "IVT=(1/g)*integral(q*V dp)"
+          },
+          "surface_700": {
+            "available": false,
+            "reason": "layer boundary unavailable",
+            "bottom_pressure_hpa": 1003.5,
+            "top_pressure_hpa": 700.0
+          },
+          "850_700": {
+            "available": false,
+            "reason": "layer boundary unavailable",
+            "bottom_pressure_hpa": 850.0,
+            "top_pressure_hpa": 700.0
+          },
+          "700_500": {
+            "available": false,
+            "reason": "layer boundary unavailable",
+            "bottom_pressure_hpa": 700.0,
+            "top_pressure_hpa": 500.0
+          }
+        },
+        "orographic_cross_barrier": {
+          "available": true,
+          "version": 2,
+          "primary_metric": "terrain_capped_ivt",
+          "vector_convention": "u positive east, v positive north; azimuth clockwise from north; positive signed_cross_barrier means transport toward the barrier",
+          "interpretation": "The primary orographic metric integrates moisture transport from the sounding surface to a representative barrier height, then projects that IVT onto the barrier-normal upslope direction. Generic pressure-layer IVT remains diagnostic context. This is a moisture-transport diagnostic, not a direct rainfall forecast.",
+          "barriers": {
+            "dinaric_west": {
+              "label": "Dinaric barrier – Trnovski gozd / Nanos / Snežnik",
+              "upslope_normal_azimuth_deg": 45.0,
+              "representative_barrier_height_msl_m": 1500.0,
+              "orientation_method": "literature_based_v1",
+              "height_method": "provisional_operational_v1",
+              "terrain_capped_ivt": {
+                "available": true,
+                "bottom_pressure_hpa": 1003.5,
+                "top_pressure_hpa": 861.7,
+                "magnitude_kg_m1_s1": 25.4,
+                "u_kg_m1_s1": -22.6,
+                "v_kg_m1_s1": -11.7,
+                "transport_to_direction_deg": 242.7,
+                "sample_count": 120,
+                "max_pressure_gap_hpa": 3.9,
+                "integration": "pressure_coordinate_trapezoidal",
+                "formula": "IVT=(1/g)*integral(q*V dp)",
+                "surface_height_msl_m": 299.0,
+                "target_height_msl_m": 1500.0,
+                "layer_depth_m": 1201.0,
+                "top_boundary_method": "measured_near_target_height",
+                "layer": "lowest_common_level_to_1500m_msl",
+                "signed_cross_barrier_kg_m1_s1": -24.3,
+                "upslope_kg_m1_s1": 0.0,
+                "signed_fraction": -0.955,
+                "upslope_fraction": 0.0,
+                "upslope_fraction_pct": 0.0,
+                "angle_to_upslope_normal_deg": 162.7
+              },
+              "diagnostic_pressure_layer_ivt": {
+                "surface_850": {
+                  "signed_cross_barrier_kg_m1_s1": -29.6,
+                  "upslope_kg_m1_s1": 0.0,
+                  "upslope_fraction_pct": 0.0,
+                  "angle_to_upslope_normal_deg": 164.8
+                }
+              },
+              "point_moisture_flux": {
+                "925": {
+                  "signed_cross_barrier_gkg_ms": -9.98,
+                  "upslope_gkg_ms": 0.0,
+                  "upslope_fraction_pct": 0.0,
+                  "angle_to_upslope_normal_deg": 158.0
+                },
+                "850": {
+                  "signed_cross_barrier_gkg_ms": -44.19,
+                  "upslope_gkg_ms": 0.0,
+                  "upslope_fraction_pct": 0.0,
+                  "angle_to_upslope_normal_deg": 179.3
+                }
+              }
+            },
+            "julian_south": {
+              "label": "Southern Julian Alps – Tolmin / Bohinj sector",
+              "upslope_normal_azimuth_deg": 45.0,
+              "representative_barrier_height_msl_m": 2000.0,
+              "orientation_method": "literature_based_v1",
+              "height_method": "provisional_operational_v1",
+              "terrain_capped_ivt": {
+                "available": false,
+                "reason": "height boundary unavailable",
+                "surface_height_msl_m": 299.0,
+                "target_height_msl_m": 2000.0
+              },
+              "diagnostic_pressure_layer_ivt": {
+                "surface_850": {
+                  "signed_cross_barrier_kg_m1_s1": -29.6,
+                  "upslope_kg_m1_s1": 0.0,
+                  "upslope_fraction_pct": 0.0,
+                  "angle_to_upslope_normal_deg": 164.8
+                }
+              },
+              "point_moisture_flux": {
+                "925": {
+                  "signed_cross_barrier_gkg_ms": -9.98,
+                  "upslope_gkg_ms": 0.0,
+                  "upslope_fraction_pct": 0.0,
+                  "angle_to_upslope_normal_deg": 158.0
+                },
+                "850": {
+                  "signed_cross_barrier_gkg_ms": -44.19,
+                  "upslope_gkg_ms": 0.0,
+                  "upslope_fraction_pct": 0.0,
+                  "angle_to_upslope_normal_deg": 179.3
+                }
+              }
+            },
+            "julian_central": {
+              "label": "Central Julian Alps",
+              "upslope_normal_azimuth_deg": 10.0,
+              "representative_barrier_height_msl_m": 2500.0,
+              "orientation_method": "literature_based_v1",
+              "height_method": "provisional_operational_v1",
+              "terrain_capped_ivt": {
+                "available": false,
+                "reason": "height boundary unavailable",
+                "surface_height_msl_m": 299.0,
+                "target_height_msl_m": 2500.0
+              },
+              "diagnostic_pressure_layer_ivt": {
+                "surface_850": {
+                  "signed_cross_barrier_kg_m1_s1": -19.8,
+                  "upslope_kg_m1_s1": 0.0,
+                  "upslope_fraction_pct": 0.0,
+                  "angle_to_upslope_normal_deg": 130.1
+                }
+              },
+              "point_moisture_flux": {
+                "925": {
+                  "signed_cross_barrier_gkg_ms": -5.87,
+                  "upslope_gkg_ms": 0.0,
+                  "upslope_fraction_pct": 0.0,
+                  "angle_to_upslope_normal_deg": 123.0
+                },
+                "850": {
+                  "signed_cross_barrier_gkg_ms": -35.75,
+                  "upslope_gkg_ms": 0.0,
+                  "upslope_fraction_pct": 0.0,
+                  "angle_to_upslope_normal_deg": 144.0
+                }
+              }
+            },
+            "kamnik_savinja": {
+              "label": "Kamnik–Savinja Alps",
+              "upslope_normal_azimuth_deg": 0.0,
+              "representative_barrier_height_msl_m": 2200.0,
+              "orientation_method": "literature_based_v1",
+              "height_method": "provisional_operational_v1",
+              "terrain_capped_ivt": {
+                "available": false,
+                "reason": "height boundary unavailable",
+                "surface_height_msl_m": 299.0,
+                "target_height_msl_m": 2200.0
+              },
+              "diagnostic_pressure_layer_ivt": {
+                "surface_850": {
+                  "signed_cross_barrier_kg_m1_s1": -15.4,
+                  "upslope_kg_m1_s1": 0.0,
+                  "upslope_fraction_pct": 0.0,
+                  "angle_to_upslope_normal_deg": 120.1
+                }
+              },
+              "point_moisture_flux": {
+                "925": {
+                  "signed_cross_barrier_gkg_ms": -4.21,
+                  "upslope_gkg_ms": 0.0,
+                  "upslope_fraction_pct": 0.0,
+                  "angle_to_upslope_normal_deg": 113.0
+                },
+                "850": {
+                  "signed_cross_barrier_gkg_ms": -30.7,
+                  "upslope_gkg_ms": 0.0,
+                  "upslope_fraction_pct": 0.0,
+                  "angle_to_upslope_normal_deg": 134.0
+                }
+              }
+            }
+          }
+        },
+        "available": true
+      },
+      "lcl_pressure_hpa": 944.47,
+      "lcl_temperature_c": -5.8,
+      "lcl_height_msl_m": 778.0,
+      "lcl_height_agl_m": 479.0,
+      "lfc_pressure_hpa": 911.64,
+      "lfc_temperature_c": -7.78,
+      "lfc_height_msl_m": 1055.0,
+      "lfc_height_agl_m": 756.0,
+      "el_pressure_hpa": 908.43,
+      "el_temperature_c": -7.98,
+      "el_height_msl_m": 1082.0,
+      "el_height_agl_m": 783.0,
+      "lifted_index_c": null,
+      "k_index_c": null,
+      "total_totals_c": null,
+      "sbcape_jkg": 0.03,
+      "sbcin_jkg": -0.34,
+      "mlcape_jkg": 0.0,
+      "mlcin_jkg": 0.0,
+      "mu_parcel_pressure_hpa": 828.0,
+      "mu_parcel_temperature_c": -3.04,
+      "mu_parcel_dewpoint_c": -7.82,
+      "mu_parcel_height_msl_m": 1816.0,
+      "mu_parcel_height_agl_m": 1517.0,
+      "freezing_level_msl_m": null,
+      "freezing_level_agl_m": null,
+      "lapse_rate_0_3km_c_per_km": null,
+      "lapse_rate_850_500_c_per_km": null,
+      "lapse_rate_700_500_c_per_km": null,
+      "standard_winds": {
+        "925": {
+          "pressure_hpa": 925,
+          "speed_ms": 4.4,
+          "direction_deg": 67.0,
+          "u_ms": -4.05,
+          "v_ms": -1.72,
+          "method": "measured"
+        },
+        "850": {
+          "pressure_hpa": 850,
+          "speed_ms": 15.9,
+          "direction_deg": 46.0,
+          "u_ms": -11.44,
+          "v_ms": -11.05,
+          "method": "measured"
+        }
+      },
+      "shear_sfc_700_ms": null,
+      "z500_m": null,
+      "thickness_925_500_m": null,
+      "bulk_shear": {
+        "0_1km": {
+          "magnitude_ms": 13.73,
+          "u_ms": -8.73,
+          "v_ms": -10.59
+        }
+      },
+      "shear_0_1km_ms": 13.73,
+      "srh": {}
+    },
+    "climatology": {
+      "available": true,
+      "calendar_day": "12-07",
+      "reference_period": "1996-2025",
+      "window": "±15 calendar days",
+      "percentile_method": "empirical_midrank",
+      "historical_time_caveat": "Most historical Ljubljana soundings were nominally 06 UTC and are not fully time-equivalent to the current 00/12 UTC schedule.",
+      "parameters": {
+        "t850": {
+          "value": -3.22,
+          "percentile": 26.9,
+          "n": 866,
+          "p10": -6.51,
+          "p50": -0.13,
+          "p90": 5.76,
+          "p95": 7.02,
+          "p99": 10.03,
+          "historical_min": -15.9,
+          "historical_min_date": "2002-12-10",
+          "historical_max": 11.8,
+          "historical_max_date": "2009-11-22",
+          "fraction_gt_0": null,
+          "fraction_gt_100": null,
+          "fraction_gt_500": null,
+          "fraction_gt_1000": null
+        },
+        "pwat_mm": {
+          "value": 4.85,
+          "percentile": 3.1,
+          "n": 515,
+          "p10": 6.0,
+          "p50": 11.24,
+          "p90": 18.54,
+          "p95": 20.25,
+          "p99": 22.97,
+          "historical_min": 2.34,
+          "historical_min_date": "2019-12-11",
+          "historical_max": 25.77,
+          "historical_max_date": "2023-12-01",
+          "fraction_gt_0": null,
+          "fraction_gt_100": null,
+          "fraction_gt_500": null,
+          "fraction_gt_1000": null
+        },
+        "q_surface_gkg": {
+          "value": 2.62,
+          "percentile": 12.8,
+          "n": 866,
+          "p10": 2.51,
+          "p50": 3.76,
+          "p90": 5.81,
+          "p95": 6.64,
+          "p99": 7.47,
+          "historical_min": 0.11,
+          "historical_min_date": "2016-12-20",
+          "historical_max": 8.13,
+          "historical_max_date": "2016-11-25",
+          "fraction_gt_0": null,
+          "fraction_gt_100": null,
+          "fraction_gt_500": null,
+          "fraction_gt_1000": null
+        },
+        "q925_gkg": {
+          "value": 2.45,
+          "percentile": 16.3,
+          "n": 863,
+          "p10": 2.19,
+          "p50": 3.75,
+          "p90": 5.78,
+          "p95": 6.41,
+          "p99": 7.29,
+          "historical_min": 0.72,
+          "historical_min_date": "2010-12-15",
+          "historical_max": 8.23,
+          "historical_max_date": "2016-11-22",
+          "fraction_gt_0": null,
+          "fraction_gt_100": null,
+          "fraction_gt_500": null,
+          "fraction_gt_1000": null
+        },
+        "q850_gkg": {
+          "value": 2.78,
+          "percentile": 42.0,
+          "n": 865,
+          "p10": 1.28,
+          "p50": 3.09,
+          "p90": 5.24,
+          "p95": 5.72,
+          "p99": 6.58,
+          "historical_min": 0.08,
+          "historical_min_date": "2004-12-10",
+          "historical_max": 7.56,
+          "historical_max_date": "2004-12-08",
+          "fraction_gt_0": null,
+          "fraction_gt_100": null,
+          "fraction_gt_500": null,
+          "fraction_gt_1000": null
+        },
+        "wind_speed_925_ms": {
+          "value": 4.4,
+          "percentile": 47.3,
+          "n": 769,
+          "p10": 1.99,
+          "p50": 5.0,
+          "p90": 10.78,
+          "p95": 12.0,
+          "p99": 14.0,
+          "historical_min": 0.0,
+          "historical_min_date": "1998-12-12",
+          "historical_max": 23.0,
+          "historical_max_date": "2017-12-12",
+          "fraction_gt_0": null,
+          "fraction_gt_100": null,
+          "fraction_gt_500": null,
+          "fraction_gt_1000": null
+        },
+        "wind_speed_850_ms": {
+          "value": 15.9,
+          "percentile": 90.0,
+          "n": 850,
+          "p10": 3.0,
+          "p50": 8.05,
+          "p90": 15.69,
+          "p95": 17.96,
+          "p99": 21.0,
+          "historical_min": 0.0,
+          "historical_min_date": "2017-11-30",
+          "historical_max": 35.0,
+          "historical_max_date": "2017-12-12",
+          "fraction_gt_0": null,
+          "fraction_gt_100": null,
+          "fraction_gt_500": null,
+          "fraction_gt_1000": null
+        },
+        "shear_0_1km_ms": {
+          "value": 13.73,
+          "percentile": 94.8,
+          "n": 287,
+          "p10": 2.34,
+          "p50": 6.83,
+          "p90": 11.92,
+          "p95": 14.15,
+          "p99": 17.08,
+          "historical_min": 0.14,
+          "historical_min_date": "2004-12-15",
+          "historical_max": 22.1,
+          "historical_max_date": "1997-12-19",
+          "fraction_gt_0": null,
+          "fraction_gt_100": null,
+          "fraction_gt_500": null,
+          "fraction_gt_1000": null
+        }
+      }
+    },
+    "inversions": {
+      "available": true,
+      "method": {
+        "vertical_grid_m": 10.0,
+        "temperature_smoothing_m": 50.0,
+        "surface_to_700_hpa": {
+          "mode": "high_sensitivity",
+          "minimum_depth_m": 20.0,
+          "minimum_delta_temperature_c": 0.1
+        },
+        "700_to_300_hpa": {
+          "mode": "selective",
+          "minimum_depth_m": 50.0,
+          "minimum_delta_temperature_c": 0.5
+        },
+        "above_300_hpa": "excluded; tropopause diagnostics handled separately",
+        "merge_gap_m": 40.0,
+        "merge_max_intervening_cooling_c": 0.15
+      },
+      "interpretation_note": "Temperature inversion strength and thermodynamic/moisture boundary strength are separate diagnostics. No inversion is automatically classified as a convective cap; parcel and CIN context is required.",
+      "summary": {
+        "total_count": 2,
+        "surface_to_700_hpa_count": 2,
+        "surface_to_700_hpa_total_depth_m": 230.0,
+        "strongest_low_level_delta_temperature_c": 5.73,
+        "strongest_low_level_gradient_c_per_km": 30.17,
+        "rejected_candidate_count": 1
+      },
+      "layers": [
+        {
+          "type": "elevated",
+          "regime": "surface-700 hPa high sensitivity",
+          "base_msl_m": 1069.0,
+          "top_msl_m": 1259.0,
+          "base_agl_m": 770.0,
+          "top_agl_m": 960.0,
+          "base_pressure_hpa": 910.0,
+          "top_pressure_hpa": 888.3,
+          "depth_m": 190.0,
+          "base_temperature_c": -7.86,
+          "top_temperature_c": -2.12,
+          "delta_temperature_c": 5.73,
+          "temperature_gradient_c_per_km": 30.17,
+          "temperature_inversion_strength": "strong",
+          "base_theta_k": 272.54,
+          "top_theta_k": 280.36,
+          "delta_theta_k": 7.82,
+          "base_dewpoint_c": -7.94,
+          "top_dewpoint_c": -3.28,
+          "delta_dewpoint_c": 4.66,
+          "base_theta_e_k": 278.99,
+          "top_theta_e_k": 289.94,
+          "delta_theta_e_k": 10.95,
+          "thermodynamic_boundary_strength": "strong"
+        },
+        {
+          "type": "elevated",
+          "regime": "surface-700 hPa high sensitivity",
+          "base_msl_m": 1779.0,
+          "top_msl_m": 1819.0,
+          "base_agl_m": 1480.0,
+          "top_agl_m": 1520.0,
+          "base_pressure_hpa": 831.9,
+          "top_pressure_hpa": 828.0,
+          "depth_m": 40.0,
+          "base_temperature_c": -3.66,
+          "top_temperature_c": -3.27,
+          "delta_temperature_c": 0.38,
+          "temperature_gradient_c_per_km": 9.58,
+          "temperature_inversion_strength": "weak",
+          "base_theta_k": 284.05,
+          "top_theta_k": 284.84,
+          "delta_theta_k": 0.79,
+          "base_dewpoint_c": -7.98,
+          "top_dewpoint_c": -7.95,
+          "delta_dewpoint_c": 0.03,
+          "base_theta_e_k": 291.42,
+          "top_theta_e_k": 292.28,
+          "delta_theta_e_k": 0.86,
+          "thermodynamic_boundary_strength": "weak"
+        }
+      ]
+    },
+    "change": {
+      "previous_term": {
+        "available": true,
+        "previous_launch_time": "2026-12-06T11:30:00Z",
+        "previous_nominal_date": "2026-12-06",
+        "previous_term": "12",
+        "delta_definition": "current_minus_previous",
+        "parameters": {
+          "t850_c": {
+            "label": "T850",
+            "current": -3.22,
+            "previous": -1.83,
+            "delta": -1.39,
+            "unit": "degC"
+          },
+          "pwat_mm": {
+            "label": "PWAT",
+            "current": 4.85,
+            "previous": 8.54,
+            "delta": -3.69,
+            "unit": "mm"
+          },
+          "mlcape_jkg": {
+            "label": "MLCAPE",
+            "current": 0.0,
+            "previous": 1.22,
+            "delta": -1.22,
+            "unit": "J/kg"
+          },
+          "q_surface_gkg": {
+            "label": "q surface",
+            "current": 2.62,
+            "previous": 2.86,
+            "delta": -0.24,
+            "unit": "g/kg"
+          },
+          "q925_gkg": {
+            "label": "q925",
+            "current": 2.45,
+            "previous": 2.56,
+            "delta": -0.11,
+            "unit": "g/kg"
+          },
+          "q850_gkg": {
+            "label": "q850",
+            "current": 2.78,
+            "previous": 2.32,
+            "delta": 0.46,
+            "unit": "g/kg"
+          }
+        },
+        "requested_nominal_date": "2026-12-06",
+        "requested_term": "12",
+        "archive_file": "data/2026/12/20261206_12.json"
+      },
+      "previous_day_same_term": {
+        "available": true,
+        "previous_launch_time": "2026-12-05T23:30:00Z",
+        "previous_nominal_date": "2026-12-06",
+        "previous_term": "00",
+        "delta_definition": "current_minus_previous",
+        "parameters": {
+          "t850_c": {
+            "label": "T850",
+            "current": -3.22,
+            "previous": -150.0,
+            "delta": 146.78,
+            "unit": "degC"
+          },
+          "pwat_mm": {
+            "label": "PWAT",
+            "current": 4.85,
+            "previous": 519.83,
+            "delta": -514.98,
+            "unit": "mm"
+          },
+          "q_surface_gkg": {
+            "label": "q surface",
+            "current": 2.62,
+            "previous": 3.01,
+            "delta": -0.39,
+            "unit": "g/kg"
+          },
+          "q925_gkg": {
+            "label": "q925",
+            "current": 2.45,
+            "previous": 0.0,
+            "delta": 2.45,
+            "unit": "g/kg"
+          },
+          "q850_gkg": {
+            "label": "q850",
+            "current": 2.78,
+            "previous": 0.0,
+            "delta": 2.78,
+            "unit": "g/kg"
+          }
+        },
+        "requested_nominal_date": "2026-12-06",
+        "requested_term": "00",
+        "archive_file": "data/2026/12/20261206_00.json"
+      }
+    }
+  }
+}
