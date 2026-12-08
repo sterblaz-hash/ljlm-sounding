@@ -1,9 +1,9 @@
 {
   "current_expected": {
-    "key": "2026-12-08_00",
+    "key": "2026-12-08_12",
     "nominal_date": "2026-12-08",
     "status": "ok",
-    "term": "00"
+    "term": "12"
   },
   "special_soundings": {},
   "station": 14015,
@@ -375,7 +375,7 @@
     },
     "2026-12-07_00": {
       "archive_file": "data/2026/12/20261207_00.json",
-      "checked_at": "2026-12-08T12:26:42.383142Z",
+      "checked_at": "2026-12-08T14:41:24.170615Z",
       "first_seen_at": "2026-12-07T00:26:37.034590Z",
       "launch_time": "2026-12-06T23:30:00Z",
       "missing_after": "2026-12-07T01:50:00Z",
@@ -389,7 +389,7 @@
     },
     "2026-12-07_12": {
       "archive_file": "data/2026/12/20261207_12.json",
-      "checked_at": "2026-12-08T12:26:42.383142Z",
+      "checked_at": "2026-12-08T14:41:24.170615Z",
       "first_seen_at": "2026-12-07T12:26:32.406019Z",
       "launch_time": "2026-12-07T11:30:00Z",
       "missing_after": "2026-12-07T13:50:00Z",
@@ -403,7 +403,7 @@
     },
     "2026-12-08_00": {
       "archive_file": "data/2026/12/20261208_00.json",
-      "checked_at": "2026-12-08T12:26:42.383142Z",
+      "checked_at": "2026-12-08T14:41:24.170615Z",
       "first_seen_at": "2026-12-08T02:01:41.401977Z",
       "launch_time": "2026-12-07T23:30:00Z",
       "missing_after": "2026-12-08T01:50:00Z",
@@ -417,19 +417,19 @@
     },
     "2026-12-08_12": {
       "archive_file": "data/2026/12/20261208_12.json",
-      "checked_at": "2026-12-08T12:26:42.383142Z",
+      "checked_at": "2026-12-08T14:41:24.170615Z",
       "first_seen_at": "2026-12-08T12:26:42.383142Z",
       "launch_time": "2026-12-08T11:30:00Z",
       "missing_after": "2026-12-08T13:50:00Z",
       "nominal_date": "2026-12-08",
-      "processed_at": "2026-12-08T12:28:44.871334Z",
-      "profile_level_count": 1502,
+      "processed_at": "2026-12-08T14:43:22.840104Z",
+      "profile_level_count": 2009,
       "retrieved_at": "2026-12-08T12:28:26.793709Z",
       "status": "ok",
       "term": "12",
       "waiting_from": "2026-12-08T12:50:00Z"
     }
   },
-  "updated_at": "2026-12-08T12:26:42.383142Z",
+  "updated_at": "2026-12-08T14:41:24.170615Z",
   "version": 1
 }
