@@ -32,13 +32,12 @@ def select_run(lead_hours: int) -> datetime:
     for offset in range(9):
         run = cycle - timedelta(hours=3 * offset)
         try:
-            listing = fetch_bytes(f'{DWD_BASE}/{run.hour:02d}/p/').decode('utf-8')
+            fetch_bytes(dwd_model_level_url(run, lead_hours, 'p', 65))
         except HTTPError as exc:
             if exc.code == 404:
                 continue
             raise
-        if dwd_model_level_url(run, lead_hours, 'p', 65).rsplit('/', 1)[1] in listing:
-            return run
+        return run
     raise RuntimeError('No current ICON-D2 run has the requested forecast lead')
 
 
@@ -70,13 +69,13 @@ def build_profile(run: datetime, lead_hours: int, workers: int) -> dict:
         nominal_date=valid.strftime('%Y-%m-%d'), term=valid.strftime('%H'),
         processed_at=utc_iso(datetime.now(timezone.utc)), source_url=DWD_BASE,
         diagnostic_notes=[
-            'Native model levels on the DWD regular latitude/longitude grid; nearest grid point.',
+            'Native model levels on the DWD triangular grid; nearest cell center.',
             'Surface-based diagnostics and AGL heights use the lowest full model level as their base.',
             'No observed surface level is inserted; model terrain may differ from station elevation.',
             'Profile requested to 100 hPa with extra native levels above for interpolation.',
         ],
     )
-    profile['source_url_template'] = dwd_model_level_url(run, lead_hours, '{variable}', 65).replace('_65_', '_{level}_')
+    profile['source_url_template'] = dwd_model_level_url(run, lead_hours, '{variable}', '{level}')
     profile['parameters'] = {
         'standard_levels': {f'{short}{p}': value_at_pressure(levels, field, p)
                             for p in (850, 700, 500)

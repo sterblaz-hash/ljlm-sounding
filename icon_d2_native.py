@@ -1,22 +1,19 @@
 """Shared DWD ICON-D2 native model-level retrieval and conversions."""
 from __future__ import annotations
-import bz2
 import json
 import math
-import os
-import re
-import tempfile
 import time
 from concurrent.futures import ThreadPoolExecutor, as_completed
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from typing import Any
 from urllib.error import HTTPError
+from urllib.parse import quote
 from urllib.request import Request, urlopen
 import numpy as np
 import metpy.calc as mpcalc
 from metpy.units import units
-from eccodes import codes_get, codes_get_array, codes_grib_new_from_file, codes_release
-DWD_BASE = "https://opendata.dwd.de/weather/nwp/icon-d2/grib"
+from eccodes import codes_get, codes_get_array, codes_is_defined, codes_new_from_message, codes_release
+DWD_BASE = "https://opendata.dwd.de/weather/nwp/v1/m/icon-d2"
 G0 = 9.80665
 EPSILON = 0.62195691
 USER_AGENT = "ljlm-sounding-icon-d2/0.1"
@@ -113,101 +110,101 @@ def speed_dir_from_uv(u: float, v: float) -> tuple[float, float]:
     return speed, direction
 
 
-def dwd_model_level_url(run: datetime, lead_hours: int, var: str, level: int) -> str:
-    cycle = f"{run.hour:02d}"
-    stamp = run.strftime("%Y%m%d%H")
-    return (
-        f"{DWD_BASE}/{cycle}/{var}/"
-        f"icon-d2_germany_regular-lat-lon_model-level_"
-        f"{stamp}_{lead_hours:03d}_{level}_{var}.grib2.bz2"
-    )
+def _dwd_url(run: datetime, lead_hours: int, var: str, level_path: str = "") -> str:
+    stamp = quote(run.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M"), safe="-T")
+    param = var if var == "{variable}" else var.upper()
+    return f"{DWD_BASE}/p/{param}{level_path}/r/{stamp}/s/PT{lead_hours:03d}H00M.grib2"
+
+
+def dwd_model_level_url(run: datetime, lead_hours: int, var: str, level: int | str) -> str:
+    return _dwd_url(run, lead_hours, var, f"/lvt1/150/lv1/{level}")
 
 
 def dwd_pressure_level_url(run: datetime, lead_hours: int, var: str, pressure_hpa: int) -> str:
-    cycle = f"{run.hour:02d}"
-    stamp = run.strftime("%Y%m%d%H")
-    return (
-        f"{DWD_BASE}/{cycle}/{var}/"
-        f"icon-d2_germany_regular-lat-lon_pressure-level_"
-        f"{stamp}_{lead_hours:03d}_{pressure_hpa}_{var}.grib2.bz2"
-    )
+    return _dwd_url(run, lead_hours, var, f"/lvt1/100/lv1/{pressure_hpa * 100}")
 
 
-def verify_dwd_run_is_live(run: datetime) -> None:
-    """DWD Open Data keeps the current run for each cycle, not a full archive."""
-    cycle = f"{run.hour:02d}"
-    url = f"{DWD_BASE}/{cycle}/p/"
-    html = fetch_bytes(url, timeout=90).decode("utf-8", errors="ignore")
-    stamp = run.strftime("%Y%m%d%H")
-    if stamp not in html:
-        candidates = sorted(set(re.findall(r"model-level_(\d{10})_", html)))
-        available = ", ".join(candidates[-3:]) if candidates else "unknown"
-        raise RuntimeError(
-            "Requested DWD native run is no longer/currently not available in the live Open Data tree. "
-            f"Requested: {stamp}; visible in cycle {cycle}: {available}. "
-            "Use a current LJLM sounding or override --run/--valid accordingly."
-        )
+_FIELD_NAMES = {"p": "pres", "qv": "q", "t": "t", "u": "u", "v": "v",
+                "hhl": "HHL", "fi": "z", "clat": "tlat", "clon": "tlon"}
 
 
-def _decode_grib(payload_bz2: bytes) -> tuple[Any, bytes]:
-    raw = bz2.decompress(payload_bz2)
-    tmp = tempfile.NamedTemporaryFile(suffix=".grib2", delete=False)
-    tmp.write(raw)
-    tmp.close()
-    f = open(tmp.name, "rb")
-    gid = codes_grib_new_from_file(f)
-    if gid is None:
-        f.close()
-        os.unlink(tmp.name)
-        raise RuntimeError("No GRIB message found")
-    return (gid, (f, tmp.name))
+def _header(gid: Any) -> dict[str, Any]:
+    keys = ("gridType", "uuidOfHGrid", "md5Section3", "numberOfDataPoints", "dataDate",
+            "dataTime", "validityDate", "validityTime", "shortName", "level", "units")
+    return {key: codes_get(gid, key) for key in keys}
 
 
-def _close_grib(gid: Any, holder: tuple[Any, str]) -> None:
-    f, name = holder
-    try:
-        codes_release(gid)
-    finally:
-        f.close()
+def _grid_signature(meta: dict[str, Any]) -> tuple[str, str, int]:
+    return meta["uuidOfHGrid"], meta["md5Section3"], meta["numberOfDataPoints"]
+
+
+def _check_field(meta: dict[str, Any], run: datetime, lead: int, var: str, level: int) -> None:
+    valid = run + timedelta(hours=lead)
+    actual = (meta["dataDate"], meta["dataTime"], meta["validityDate"], meta["validityTime"],
+              meta["shortName"], meta["level"])
+    expected = (int(run.strftime("%Y%m%d")), int(run.strftime("%H%M")),
+                int(valid.strftime("%Y%m%d")), int(valid.strftime("%H%M")),
+                _FIELD_NAMES[var], level)
+    if actual != expected:
+        raise RuntimeError(f"Unexpected DWD GRIB metadata: {actual}; expected {expected}")
+    if meta["gridType"] != "unstructured_grid" or not meta["uuidOfHGrid"]:
+        raise RuntimeError("DWD field does not identify a native grid")
+
+
+def _nearest_grid_index(lats: np.ndarray, lons: np.ndarray, latitude: float, longitude: float) -> int:
+    distance = (np.sin(np.radians(lats - latitude) / 2) ** 2
+                + np.cos(np.radians(lats)) * math.cos(math.radians(latitude))
+                * np.sin(np.radians(lons - longitude) / 2) ** 2)
+    return int(np.argmin(distance))
+
+
+def _grid_coordinates(run: datetime, latitude: float, longitude: float):
+    axes = []
+    grids = []
+    nbytes = 0
+    for var, unit in (("clat", "Degree N"), ("clon", "Degree E")):
+        payload = fetch_bytes(_dwd_url(run, 0, var), timeout=120)
+        gid = codes_new_from_message(payload)
         try:
-            os.unlink(name)
-        except OSError:
-            pass
+            meta = _header(gid)
+            _check_field(meta, run, 0, var, 0)
+            values = np.asarray(codes_get_array(gid, "values"), dtype=float)
+            limit = 90 if var == "clat" else 360
+            if (meta["units"] != unit or values.size != meta["numberOfDataPoints"]
+                    or codes_get(gid, "numberOfMissing") != 0
+                    or not np.all(np.isfinite(values)) or np.any(np.abs(values) > limit)):
+                raise RuntimeError(f"Invalid native grid coordinates: {var}")
+            axes.append(values)
+            grids.append(_grid_signature(meta))
+            nbytes += len(payload)
+        finally:
+            codes_release(gid)
+    if grids[0] != grids[1]:
+        raise RuntimeError("CLAT and CLON grid definitions differ")
+    lats, lons = axes
+    index = _nearest_grid_index(lats, lons, latitude, longitude)
+    return index, float(lats[index]), float(lons[index]), grids[0], nbytes
 
 
-def nearest_grid_index_from_payload(payload_bz2: bytes, latitude: float, longitude: float) -> tuple[int, float, float]:
-    gid, holder = _decode_grib(payload_bz2)
-    try:
-        lats = np.asarray(codes_get_array(gid, "latitudes"), dtype=float)
-        lons = np.asarray(codes_get_array(gid, "longitudes"), dtype=float)
-        lon_delta = ((lons - longitude + 180.0) % 360.0) - 180.0
-        metric = (lats - latitude) ** 2 + (lon_delta * math.cos(math.radians(latitude))) ** 2
-        idx = int(np.nanargmin(metric))
-        return idx, float(lats[idx]), float(lons[idx])
-    finally:
-        _close_grib(gid, holder)
-
-
-def value_from_payload(payload_bz2: bytes, grid_index: int) -> tuple[float | None, dict[str, Any]]:
-    gid, holder = _decode_grib(payload_bz2)
-    try:
-        values = np.asarray(codes_get_array(gid, "values"), dtype=float)
-        value = safe_float(values[grid_index]) if grid_index < values.size else None
-        meta = {}
-        for key in ("units", "level", "step", "dataDate", "dataTime", "shortName", "typeOfLevel"):
-            try:
-                meta[key] = codes_get(gid, key)
-            except Exception:
-                pass
-        return value, meta
-    finally:
-        _close_grib(gid, holder)
-
-
-def fetch_one_dwd_value(url: str, grid_index: int) -> tuple[float | None, dict[str, Any], int]:
+def fetch_one_dwd_value(url: str, grid_index: int, grid_signature: tuple[str, str, int],
+                        run: datetime, lead: int, var: str, level: int):
     payload = fetch_bytes(url, timeout=120)
-    value, meta = value_from_payload(payload, grid_index)
-    return value, meta, len(payload)
+    gid = codes_new_from_message(payload)
+    try:
+        meta = _header(gid)
+        _check_field(meta, run, lead, var, level)
+        if _grid_signature(meta) != grid_signature:
+            raise RuntimeError(f"Native grid mismatch: {url}")
+        # ICON-D2 U/V are geographical components at cell centers. Reject an
+        # explicitly grid-relative message if DWD adds the component flag.
+        if var in ("u", "v") and codes_is_defined(gid, "uvRelativeToGrid") and codes_get(gid, "uvRelativeToGrid"):
+            raise RuntimeError(f"Unexpected grid-relative wind: {url}")
+        if codes_get(gid, "bitmapPresent") and not codes_get_array(gid, "bitmap")[grid_index]:
+            return None, meta, len(payload)
+        value = safe_float(codes_get_array(gid, "values")[grid_index])
+        return value, meta, len(payload)
+    finally:
+        codes_release(gid)
 
 
 def fetch_dwd_native_profile(
@@ -222,47 +219,33 @@ def fetch_dwd_native_profile(
     if lead_hours < 0:
         raise ValueError("lead_hours cannot be negative")
 
-    verify_dwd_run_is_live(run)
-
     t_start = time.perf_counter()
-    compressed_bytes = 0
+    grid_index, grid_lat, grid_lon, grid_signature, download_bytes = _grid_coordinates(
+        run, latitude, longitude)
 
-    # Establish the regular-grid point once from the near-surface pressure file.
-    seed_url = dwd_model_level_url(run, lead_hours, "p", 65)
-    seed_payload = fetch_bytes(seed_url, timeout=120)
-    compressed_bytes += len(seed_payload)
-    grid_index, grid_lat, grid_lon = nearest_grid_index_from_payload(seed_payload, latitude, longitude)
-    p65, p65_meta = value_from_payload(seed_payload, grid_index)
+    pressure_by_level: dict[int, float] = {}
 
-    pressure_by_level: dict[int, float | None] = {65: p65}
-    p_meta_by_level: dict[int, dict[str, Any]] = {65: p65_meta}
-
-    # First fetch pressure at all 65 model levels. This lets us avoid downloading
-    # T/QV/U/V above the requested top pressure.
     def get_p(level: int):
         url = dwd_model_level_url(run, lead_hours, "p", level)
-        v, meta, nbytes = fetch_one_dwd_value(url, grid_index)
-        return level, v, meta, nbytes
+        value, meta, nbytes = fetch_one_dwd_value(
+            url, grid_index, grid_signature, run, lead_hours, "p", level)
+        if value is None or value <= 0 or meta["units"] != "Pa":
+            raise RuntimeError(f"Missing or invalid native pressure at model level {level}")
+        return level, value, nbytes
+
+    # Check the exact requested cycle and lead before launching other requests.
+    level, value, nbytes = get_p(65)
+    pressure_by_level[level] = value
+    download_bytes += nbytes
 
     with ThreadPoolExecutor(max_workers=max(1, workers)) as ex:
         futures = [ex.submit(get_p, level) for level in range(1, 65)]
         for fut in as_completed(futures):
-            level, value, meta, nbytes = fut.result()
+            level, value, nbytes = fut.result()
             pressure_by_level[level] = value
-            p_meta_by_level[level] = meta
-            compressed_bytes += nbytes
+            download_bytes += nbytes
 
-    # Convert pressure Pa -> hPa when necessary.
-    p_hpa_by_level: dict[int, float] = {}
-    for level, value in pressure_by_level.items():
-        if value is None:
-            continue
-        p_hpa = value / 100.0 if value > 2000 else value
-        if math.isfinite(p_hpa):
-            p_hpa_by_level[level] = p_hpa
-
-    if not p_hpa_by_level:
-        raise RuntimeError("DWD native pressure profile is empty")
+    p_hpa_by_level = {level: value / 100.0 for level, value in pressure_by_level.items()}
 
     # Include one level above the requested top where possible to support interpolation.
     selected = sorted(
@@ -283,16 +266,18 @@ def fetch_dwd_native_profile(
 
     def get_var(level: int, var: str):
         url = dwd_model_level_url(run, lead_hours, var, level)
-        v, meta, nbytes = fetch_one_dwd_value(url, grid_index)
-        return level, var, v, meta, nbytes
+        v, meta, nbytes = fetch_one_dwd_value(
+            url, grid_index, grid_signature, run, lead_hours, var, level)
+        if v is None or meta["units"] != {"t": "K", "qv": "kg kg**-1", "u": "m s**-1", "v": "m s**-1"}[var]:
+            raise RuntimeError(f"Missing or invalid {var} at model level {level}")
+        return level, var, v, nbytes
 
     with ThreadPoolExecutor(max_workers=max(1, workers)) as ex:
         futures = [ex.submit(get_var, level, var) for level, var in tasks]
         for fut in as_completed(futures):
-            level, var, value, meta, nbytes = fut.result()
-            compressed_bytes += nbytes
+            level, var, value, nbytes = fut.result()
+            download_bytes += nbytes
             raw[level][var] = value
-            raw[level][f"{var}_units"] = meta.get("units")
 
     levels = []
     for model_level in selected:
@@ -306,10 +291,8 @@ def fetch_dwd_native_profile(
         if p_hpa is None or t is None:
             continue
 
-        t_c = float(t) - 273.15 if float(t) > 150 else float(t)
+        t_c = float(t) - 273.15
         q = safe_float(qv)
-        if q is not None and q > 0.2:  # defensive: g/kg -> kg/kg
-            q /= 1000.0
 
         td_c = dewpoint_from_q(p_hpa, q) if q is not None else None
         theta, thetae = theta_thetae(p_hpa, t_c, td_c)
@@ -340,22 +323,12 @@ def fetch_dwd_native_profile(
     for pressure in (1000, 500):
         url = dwd_pressure_level_url(run, lead_hours, "fi", pressure)
         try:
-            payload = fetch_bytes(url, timeout=120)
-            compressed_bytes += len(payload)
-            # Pressure-level regular grid may be the same grid, but determine nearest
-            # independently to avoid silently assuming array identity.
-            fi_index, _, _ = nearest_grid_index_from_payload(payload, latitude, longitude)
-            fi, meta = value_from_payload(payload, fi_index)
-            if fi is None:
-                z = None
-            else:
-                unit_text = str(meta.get("units", "")).lower()
-                if "m2" in unit_text or "m**2" in unit_text or "s-2" in unit_text or "s**-2" in unit_text:
-                    z = fi / G0
-                else:
-                    # DWD FI is normally geopotential; numerical fallback prevents
-                    # accidental 55 km Z500 if the units metadata is unusual.
-                    z = fi / G0 if pressure == 500 and fi > 20000 else fi
+            fi, meta, nbytes = fetch_one_dwd_value(
+                url, grid_index, grid_signature, run, lead_hours, "fi", pressure)
+            download_bytes += nbytes
+            if meta["units"] != "m**2 s**-2":
+                raise RuntimeError(f"Unexpected FI units: {meta['units']}")
+            z = fi / G0 if fi is not None else None
             synoptic[f"z{pressure}_m"] = round_or_none(z, 1)
         except HTTPError as exc:
             if exc.code == 404:
@@ -379,10 +352,12 @@ def fetch_dwd_native_profile(
         "grid_latitude": round(grid_lat, 5),
         "grid_longitude": round(grid_lon, 5),
         "grid_index": grid_index,
+        "grid_signature": grid_signature,
+        "grid_type": "unstructured_grid",
         "native_levels_count": len(levels),
         "native_levels_selected": selected,
         "top_pressure_requested_hpa": top_hpa,
-        "compressed_download_mb": round(compressed_bytes / 1024 / 1024, 2),
+        "compressed_download_mb": round(download_bytes / 1024 / 1024, 2),
         "fetch_seconds": round(elapsed, 2),
         "z500_m": round_or_none(z500, 1),
         "thickness_1000_500_m": round_or_none(thickness, 1),
@@ -394,23 +369,14 @@ def fetch_dwd_native_profile(
 def add_native_heights(profile: dict[str, Any], workers: int = 4) -> None:
     """Attach full-level midpoint heights from adjacent DWD HHL interfaces."""
     run = parse_utc(profile['run_time'])
-    base = f"{DWD_BASE}/{run.hour:02d}/hhl/"
-    listing = fetch_bytes(base).decode('utf-8')
-    stamp = run.strftime('%Y%m%d%H')
-    files = dict((int(level), name) for name, level in re.findall(
-        rf'href="(icon-d2_germany_regular-lat-lon_time-invariant_{stamp}_000_(\d+)_hhl.grib2.bz2)"', listing))
     needed = {i for row in profile['levels'] for i in (row['model_level'], row['model_level'] + 1)}
-    if not needed <= files.keys():
-        raise RuntimeError('Native HHL interfaces are incomplete for the requested run')
+    urls = {k: dwd_model_level_url(run, 0, "hhl", k) for k in sorted(needed)}
 
     def get_height(level):
-        payload = fetch_bytes(base + files[level], timeout=120)
-        index, lat, lon = nearest_grid_index_from_payload(
-            payload, profile['requested_latitude'], profile['requested_longitude'])
-        if abs(lat - profile['grid_latitude']) > 1e-4 or abs(lon - profile['grid_longitude']) > 1e-4:
-            raise RuntimeError('HHL and thermodynamic grid points differ')
-        value, meta = value_from_payload(payload, index)
-        if value is None or meta.get('units') != 'm' or int(meta['level']) != level:
+        value, meta, _ = fetch_one_dwd_value(
+            urls[level], profile['grid_index'], tuple(profile['grid_signature']),
+            run, 0, "hhl", level)
+        if value is None or meta["units"] != "m":
             raise RuntimeError(f'Invalid native HHL interface {level}: {meta}')
         return level, value
 
@@ -423,4 +389,4 @@ def add_native_heights(profile: dict[str, Any], workers: int = 4) -> None:
         row['height_m'] = round((heights[k] + heights[k + 1]) / 2, 2)
     profile['height_method'] = 'Midpoint of adjacent native HHL interfaces, metres above mean sea level'
     profile['grid_surface_height_m'] = round(heights[66], 2)
-    profile['height_source_urls'] = [base + files[k] for k in sorted(needed)]
+    profile['height_source_urls'] = list(urls.values())
