@@ -1,0 +1,36 @@
+name: ICON-D2 DWD v1 branch smoke test
+on:
+  push:
+    branches:
+      - ci/icon-d2-dwd-v1-smoke
+permissions:
+  contents: read
+jobs:
+  forecast:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      MPLBACKEND: Agg
+      PYTHONDONTWRITEBYTECODE: "1"
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install dependencies
+        run: python -m pip install --retries 10 --timeout 60 -r requirements.txt
+      - name: Test timing, profiles and publication
+        run: python -m unittest test_icon_d2_pipeline test_icon_d2_forecast test_icon_d2_verification -v
+      - name: Run operational extractor without pushing products
+        run: python extract_icon_d2.py --run 2026-12-10T12:00Z --lead-hours 12 --publish-verification
+      - uses: actions/upload-artifact@v4
+        with:
+          name: icon-d2-ljlm-smoke-2026121012
+          path: |
+            models/icon-d2/2026121012/ljlm_f012.json
+            models/icon-d2/2026121012/diagnostics/f012/
+            models/icon-d2/latest/00/
+          if-no-files-found: error
+          retention-days: 7
