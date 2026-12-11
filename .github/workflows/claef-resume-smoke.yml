@@ -1,0 +1,55 @@
+name: C-LAEF Range Cache Smoke Test
+on:
+  push:
+    branches: [ci/claef-resume-ranges]
+    paths: ['.github/workflows/claef-resume-smoke.yml']
+permissions:
+  contents: read
+jobs:
+  smoke:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    env:
+      MPLBACKEND: Agg
+      PYTHONDONTWRITEBYTECODE: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install -r requirements.txt h5py==3.16.0
+      - name: Test offline including interrupted extraction
+        run: python -m unittest test_claef_pressure_profile test_claef_sounding test_claef_transfer_resilience
+      - name: Verify the exact live sounding and reuse of validated data
+        run: |
+          set -euo pipefail
+          export CLAEF_RANGE_CACHE_DIR
+          CLAEF_RANGE_CACHE_DIR="$(mktemp -d "$RUNNER_TEMP/claef-ranges.XXXXXX")"
+          generate() {
+            python extract_claef.py --run 2026-12-11T12:00:00Z --lead-hours 12 --publish-verification
+          }
+          generate || { sleep 15; generate; }
+          cp models/claef/2026121112/ljlm_f012.json "$RUNNER_TEMP/baseline.json"
+          generate
+          python - <<'PY'
+          import json, os
+          from pathlib import Path
+          before = json.loads((Path(os.environ['RUNNER_TEMP']) / 'baseline.json').read_text())
+          results = [json.loads(Path(path).read_text()) for path in (
+              'models/claef/2026121112/ljlm_f012.json', 'models/claef/latest/00/sounding.json')]
+          for product in results:
+              assert (product['run_time'], product['valid_time'], product['lead_hours']) == ('2026-12-11T12:00:00Z', '2026-12-12T00:00:00Z', 12)
+              assert len(product['pressure_levels_hpa']) == 11
+              assert all(before[key] == product[key] for key in ('levels', 'parameters', 'source'))
+              assert product['remote_access']['http_requests'] == 1
+              assert product['remote_access']['body_bytes_transferred'] == 0
+              assert product['remote_access']['cache_hits'] > 0
+          print('Verified exact cycle, identical local publication and warm cache:', results[0]['remote_access']['cache_bytes_reused'])
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: claef-2026121112-range-cache-smoke
+          path: models/claef/2026121112/
+          if-no-files-found: error
