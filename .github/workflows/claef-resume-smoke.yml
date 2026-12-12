@@ -43,9 +43,12 @@ jobs:
               assert (product['run_time'], product['valid_time'], product['lead_hours']) == ('2026-12-12T12:00:00Z', '2026-12-13T00:00:00Z', 12)
               assert len(product['pressure_levels_hpa']) == 11
               assert all(before[key] == product[key] for key in ('levels', 'parameters', 'source'))
-              assert product['remote_access']['http_requests'] == 1
-              assert product['remote_access']['body_bytes_transferred'] == 0
-              assert product['remote_access']['cache_hits'] > 0
+              remote = product['remote_access']
+              print('Warm pass:', {key: remote[key] for key in ('http_requests', 'body_bytes_transferred', 'cache_hits', 'cache_bytes_reused')})
+              assert 1 <= remote['http_requests'] <= 3, 'Expected one HEAD with at most two retries'
+              assert remote['body_bytes_transferred'] == 0, 'Warm pass downloaded data'
+              assert remote['ranges'] == [], 'Warm pass fetched a new byte range'
+              assert remote['cache_hits'] > 0 and remote['cache_bytes_reused'] > 0, 'No cached data reused'
           print('Verified exact cycle, identical local publication and warm cache:', results[0]['remote_access']['cache_bytes_reused'])
           PY
       - uses: actions/upload-artifact@v4
