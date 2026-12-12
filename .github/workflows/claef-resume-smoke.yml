@@ -28,19 +28,19 @@ jobs:
           export CLAEF_RANGE_CACHE_DIR
           CLAEF_RANGE_CACHE_DIR="$(mktemp -d "$RUNNER_TEMP/claef-ranges.XXXXXX")"
           generate() {
-            python extract_claef.py --run 2026-12-11T12:00:00Z --lead-hours 12 --publish-verification
+            python extract_claef.py --run 2026-12-12T00:00:00Z --lead-hours 12 --publish-verification
           }
           generate || { sleep 15; generate; }
-          cp models/claef/2026121112/ljlm_f012.json "$RUNNER_TEMP/baseline.json"
+          cp models/claef/2026121200/ljlm_f012.json "$RUNNER_TEMP/baseline.json"
           generate
           python - <<'PY'
           import json, os
           from pathlib import Path
           before = json.loads((Path(os.environ['RUNNER_TEMP']) / 'baseline.json').read_text())
           results = [json.loads(Path(path).read_text()) for path in (
-              'models/claef/2026121112/ljlm_f012.json', 'models/claef/latest/00/sounding.json')]
+              'models/claef/2026121200/ljlm_f012.json', 'models/claef/latest/12/sounding.json')]
           for product in results:
-              assert (product['run_time'], product['valid_time'], product['lead_hours']) == ('2026-12-11T12:00:00Z', '2026-12-12T00:00:00Z', 12)
+              assert (product['run_time'], product['valid_time'], product['lead_hours']) == ('2026-12-12T00:00:00Z', '2026-12-12T12:00:00Z', 12)
               assert len(product['pressure_levels_hpa']) == 11
               assert all(before[key] == product[key] for key in ('levels', 'parameters', 'source'))
               assert product['remote_access']['http_requests'] == 1
@@ -50,6 +50,6 @@ jobs:
           PY
       - uses: actions/upload-artifact@v4
         with:
-          name: claef-2026121112-range-cache-smoke
-          path: models/claef/2026121112/
+          name: claef-2026121200-range-cache-smoke
+          path: models/claef/2026121200/
           if-no-files-found: error
