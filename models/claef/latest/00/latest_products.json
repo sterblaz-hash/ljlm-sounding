@@ -2,12 +2,12 @@
   "version": 2,
   "station": 14015,
   "station_name": "Ljubljana",
-  "sounding_id": "claef_2026121512_f012",
-  "nominal_date": "2026-12-16",
+  "sounding_id": "claef_2026121612_f012",
+  "nominal_date": "2026-12-17",
   "term": "00",
   "launch_time": null,
-  "processed_at": "2026-12-15T16:42:25.743142Z",
-  "rendered_at": "2026-12-15T16:42:28.311261Z",
+  "processed_at": "2026-12-16T22:50:42.042083Z",
+  "rendered_at": "2026-12-16T22:50:44.189351Z",
   "latest": {
     "skewt": "models/claef/latest/00/skewt.png",
     "lowlevel": "models/claef/latest/00/lowlevel.png",
@@ -16,11 +16,11 @@
     "hodograph": "models/claef/latest/00/hodograph.png"
   },
   "archive": {
-    "skewt": "models/claef/2026121512/diagnostics/f012/2026/12/20261216_00_skewt.png",
-    "lowlevel": "models/claef/2026121512/diagnostics/f012/2026/12/20261216_00_lowlevel.png",
-    "skewt_zoom": "models/claef/2026121512/diagnostics/f012/2026/12/20261216_00_skewt_zoom.png",
-    "thetae": "models/claef/2026121512/diagnostics/f012/2026/12/20261216_00_thetae.png",
-    "hodograph": "models/claef/2026121512/diagnostics/f012/2026/12/20261216_00_hodograph.png"
+    "skewt": "models/claef/2026121612/diagnostics/f012/2026/12/20261217_00_skewt.png",
+    "lowlevel": "models/claef/2026121612/diagnostics/f012/2026/12/20261217_00_lowlevel.png",
+    "skewt_zoom": "models/claef/2026121612/diagnostics/f012/2026/12/20261217_00_skewt_zoom.png",
+    "thetae": "models/claef/2026121612/diagnostics/f012/2026/12/20261217_00_thetae.png",
+    "hodograph": "models/claef/2026121612/diagnostics/f012/2026/12/20261217_00_hodograph.png"
   },
   "skewt": "models/claef/latest/00/skewt.png",
   "skewt_zoom": "models/claef/latest/00/skewt_zoom.png",
@@ -29,19 +29,19 @@
   "hodograph": "models/claef/latest/00/hodograph.png",
   "profile_type": "model",
   "model": "C-LAEF",
-  "run_time": "2026-12-15T12:00:00Z",
-  "valid_time": "2026-12-16T00:00:00Z",
+  "run_time": "2026-12-16T12:00:00Z",
+  "valid_time": "2026-12-17T00:00:00Z",
   "lead_hours": 12,
   "requested_latitude": 46.0656,
   "requested_longitude": 14.5122,
   "grid_latitude": 46.06199999999979,
   "grid_longitude": 14.508700000000164,
   "source": {
-    "url": "https://public.hub.geosphere.at/datahub/resources/nwp-v2-1h-1km/filelisting/nwp_2026121512.nc",
-    "etag": "4c1740c1f9d4cf925cc55d912f13b566-184",
-    "file_size_bytes": 9629517400
+    "url": "https://public.hub.geosphere.at/datahub/resources/nwp-v2-1h-1km/filelisting/nwp_2026121612.nc",
+    "etag": "ab88f99c77e4e59cd42e026d35c696da-185",
+    "file_size_bytes": 9697230683
   },
   "sounding": "models/claef/latest/00/sounding.json",
-  "verification_date": "2026-12-16",
+  "verification_date": "2026-12-17",
   "verification_term": "00"
 }
