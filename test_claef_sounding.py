@@ -253,6 +253,54 @@ class NetCDFTests(unittest.TestCase):
         self.assertEqual(data['valid_time'], '2026-10-09T12:00:00Z')
         self.assertEqual(data['pressure_levels_hpa'], p.EXPECTED_PRESSURES)
 
+    def test_exact_cycle_resumes_after_failed_range_with_identical_profile(self):
+        from unittest.mock import Mock, call
+        from urllib.error import URLError
+
+        raw = self.fixture().getvalue().ljust(2 * 1024 * 1024, b'\0')
+        url = p.BULK + 'resources/nwp-v2-1h-1km/filelisting/nwp_2026100900.nc'
+        offset = 1024 * 1024
+        fail = {True}
+
+        def fetch(request_url, start=None, end=None, total=None, etag=None, *, head=False):
+            self.assertEqual(request_url, url)  # No metadata endpoint or listing.
+            if head:
+                return {'bytes': len(raw), 'etag': 'etag-one'}
+            self.assertEqual((total, etag), (len(raw), 'etag-one'))
+            if start == offset and fail:
+                fail.clear()
+                raise URLError('simulated interruption')
+            return raw[start:end + 1]
+
+        original = p.inspect_and_extract
+        def inspect(remote, *args, **kwargs):
+            remote.seek(offset)
+            remote.read(16)
+            remote.seek(0)
+            return original(remote, *args, **kwargs)
+
+        client = p.TransferClient()
+        client.get = Mock(side_effect=fetch)
+        reference = '2026-10-09T00:00:00Z'
+        with tempfile.TemporaryDirectory() as temp, patch.dict('os.environ', {'CLAEF_RANGE_CACHE_DIR': temp}), \
+                patch.object(p, 'inspect_and_extract', side_effect=inspect):
+            with self.assertRaisesRegex(URLError, 'simulated interruption'):
+                p.extract_product(client=client, reference_time=reference, sounding=True)
+            client.get.reset_mock()
+            resumed = p.extract_product(client=client, reference_time=reference, sounding=True)
+            self.assertEqual(client.get.call_args_list, [
+                call(url, head=True), call(url, offset, offset + p.METADATA_BLOCK - 1, len(raw), 'etag-one'),
+            ])
+            self.assertEqual(resumed['remote_access']['cache_bytes_reused'], offset)
+            baseline = original(self.fixture(), 12, sounding=True)
+            for key in ('levels', 'surface', 'grid_point', 'valid_time', 'reference_time'):
+                self.assertEqual(resumed[key], baseline[key])
+
+            cache = p.RangeCache(temp, url, len(raw), 'new-etag')
+            changed = Mock(return_value=b'new')
+            self.assertEqual(cache.read_or_fetch(0, 2, changed), b'new')
+            changed.assert_called_once_with()
+
     def test_units_dimensions_packing_and_times_refused(self):
         import h5py
         mutations = [('w', 'units', 'm s-1'), ('sp', 'scale_factor', .01),

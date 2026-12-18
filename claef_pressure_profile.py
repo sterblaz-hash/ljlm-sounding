@@ -8,12 +8,15 @@ Up to 3 attempts per transient request, <=1 request/s, 30s timeout; existing out
 """
 import argparse
 from datetime import datetime, timedelta, timezone
+import hashlib
 import io
 import json
 import math
+import os
 from pathlib import Path
 import re
 import sys
+import tempfile
 import time
 from urllib.error import HTTPError, URLError
 from urllib.request import Request, urlopen
@@ -91,7 +94,7 @@ class TransferClient:
                 raise SafetyRefusal('Oversized response body; no fallback download.')
         return b''.join(chunks)
 
-    def get(self, url, start=None, end=None, total=None, etag=None):
+    def get(self, url, start=None, end=None, total=None, etag=None, *, head=False):
         limit = METADATA_BLOCK if start is None else end - start + 1
         if limit <= 0 or limit > MAX_RANGE:
             raise SafetyRefusal('Invalid transfer size; refusing bulk download.')
@@ -104,7 +107,7 @@ class TransferClient:
             headers['If-Match'] = '"' + etag.strip('"') + '"'
         # Never include URL query arguments or tokens in diagnostic logs.
         filename = url.split('?', 1)[0].rsplit('/', 1)[-1] or '(listing)'
-        description = f'range={start}-{end}' if start is not None else 'metadata/listing'
+        description = f'range={start}-{end}' if start is not None else ('object HEAD' if head else 'metadata/listing')
         for attempt in range(1, self.MAX_ATTEMPTS + 1):
             if self.requests >= MAX_REQUESTS or self.bytes + limit > MAX_TOTAL:
                 raise SafetyRefusal('Transfer/request budget exceeded; refusing bulk download.')
@@ -117,7 +120,15 @@ class TransferClient:
             print(f'C-LAEF HTTP #{index}/{MAX_REQUESTS} attempt {attempt}/{self.MAX_ATTEMPTS} '
                   f'{filename} {description}', file=sys.stderr, flush=True)
             try:
-                with urlopen(Request(url, headers=headers), timeout=30) as response:
+                with urlopen(Request(url, headers=headers, method='HEAD' if head else 'GET'), timeout=30) as response:
+                    if head:
+                        size = response.headers.get('Content-Length', '')
+                        tag = response.headers.get('ETag', '')
+                        if (response.status != 200 or not size.isascii() or not size.isdecimal()
+                                or int(size) <= 1024 * 1024 or not re.fullmatch(r'"[^"\r\n]+"', tag)
+                                or response.headers.get('Content-Encoding', 'identity') != 'identity'):
+                            raise SafetyRefusal('Invalid size or strong ETag for exact-cycle NetCDF.')
+                        return {'bytes': int(size), 'etag': tag.strip('"')}
                     if start is not None:
                         expected = f'bytes {start}-{end}/{total}'
                         if response.status != 206 or response.headers.get('Content-Range') != expected:
@@ -164,13 +175,48 @@ class TransferClient:
             time.sleep(self.RETRY_DELAYS[attempt - 1])
 
 
+class RangeCache:
+    """Reuse complete, validated ranges only within this job and object version."""
+
+    def __init__(self, root, url, size, etag):
+        key = hashlib.sha256(json.dumps([url, size, etag], separators=(',', ':')).encode()).hexdigest()
+        self.path = Path(root) / key
+        self.path.mkdir(mode=0o700, parents=True, exist_ok=True)
+        self.bytes = sum(p.stat().st_size for p in self.path.glob('*.range'))
+        self.hits = 0
+        self.reused_bytes = 0
+
+    def read_or_fetch(self, start, end, fetch):
+        path = self.path / f'{start}-{end}.range'
+        size = end - start + 1
+        if path.is_file() and path.stat().st_size == size:
+            data = path.read_bytes()
+            if len(data) == size:
+                self.hits += 1
+                self.reused_bytes += size
+                return data
+        data = fetch()
+        if len(data) == size and self.bytes + size <= MAX_TOTAL:
+            with tempfile.NamedTemporaryFile(dir=self.path, delete=False) as handle:
+                temporary = Path(handle.name)
+                try:
+                    handle.write(data)
+                    handle.close()
+                    temporary.replace(path)
+                finally:
+                    temporary.unlink(missing_ok=True)
+            self.bytes += size
+        return data
+
+
 class RangeFile(io.RawIOBase):
     """h5py file-like reader with bounded range reads and reusable small blocks."""
-    def __init__(self, client, selected, prefix=None):
+    def __init__(self, client, selected, prefix=None, cache=None):
         self.client, self.selected, self.position = client, selected, 0
         self.size = selected['bytes']
         self.url = BULK + selected['key']
         self.blocks = {}
+        self.cache = cache
         if prefix is not None:
             self.seed_prefix(prefix)
 
@@ -191,7 +237,9 @@ class RangeFile(io.RawIOBase):
         return position
 
     def fetch(self, start, end):
-        return self.client.get(self.url, start, end, self.size, self.selected['etag'])
+        def fetch():
+            return self.client.get(self.url, start, end, self.size, self.selected['etag'])
+        return self.cache.read_or_fetch(start, end, fetch) if self.cache is not None else fetch()
 
     def readinto(self, buffer):
         length = len(buffer)
@@ -419,35 +467,51 @@ def inspect_and_extract(remote, lead_hours, *, sounding=False):
 def extract_product(lead_hours=12, client=None, discovery=None, prefix=None, reference_time=None, *, sounding=False):
     if not isinstance(lead_hours, int) or not 0 <= lead_hours <= 60: raise ProbeError('Lead must be an integer 0–60 h.')
     client = client or TransferClient()
-    if discovery is None:
-        grid = json.loads(client.get(GRID_METADATA_URL))
-        files = parse_listing(client.get(LISTING_URL))
-    else:
-        grid, files = discovery
-    if not isinstance(grid.get('parameters'), list): raise ProbeError('Invalid official grid metadata.')
-    files = [item for item in files if re.fullmatch(r'resources/nwp-v2-1h-1km/filelisting/nwp_\d{10}\.nc', item['key'])]
-    if not files: raise ProbeError('No suitable deterministic NetCDF file.')
     if reference_time is not None:
-        stamp = parse_time(reference_time).astimezone(timezone.utc).strftime('%Y%m%d%H')
-        if parse_time(reference_time).minute or parse_time(reference_time).second or parse_time(reference_time).microsecond:
+        reference = parse_time(reference_time).astimezone(timezone.utc)
+        if reference.minute or reference.second or reference.microsecond:
             raise ProbeError('Reference time must be a whole UTC hour.')
-        files = [item for item in files if item['key'].endswith('nwp_' + stamp + '.nc')]
+        stamp = reference.strftime('%Y%m%d%H')
+
+    if reference_time is not None and discovery is None:
+        key = f'resources/{DATASET}/filelisting/nwp_{stamp}.nc'
+        selected = {'key': key, **client.get(BULK + key, head=True)}
+        grid = {'parameters': [], 'last_forecast_reftime': None}
+    else:
+        if discovery is None:
+            grid = json.loads(client.get(GRID_METADATA_URL))
+            files = parse_listing(client.get(LISTING_URL))
+        else:
+            grid, files = discovery
+        if not isinstance(grid.get('parameters'), list):
+            raise ProbeError('Invalid official grid metadata.')
+        files = [item for item in files if re.fullmatch(r'resources/nwp-v2-1h-1km/filelisting/nwp_\d{10}\.nc', item['key'])]
         if not files:
-            raise ProbeError('Requested cycle is absent from public listing; no substitute cycle.')
-    selected = max(files, key=lambda item: item['key'])
-    if prefix is None:
-        prefix = client.get(BULK + selected['key'], 0, 1024 * 1024 - 1, selected['bytes'], selected['etag'])
-    remote = RangeFile(client, selected, prefix)
+            raise ProbeError('No suitable deterministic NetCDF file.')
+        if reference_time is not None:
+            files = [item for item in files if item['key'].endswith('nwp_' + stamp + '.nc')]
+            if not files:
+                raise ProbeError('Requested cycle is absent from public listing; no substitute cycle.')
+        selected = max(files, key=lambda item: item['key'])
+
+    cache_dir = os.environ.get('CLAEF_RANGE_CACHE_DIR')
+    cache = RangeCache(cache_dir, BULK + selected['key'], selected['bytes'], selected['etag']) if cache_dir else None
+    remote = RangeFile(client, selected, cache=cache)
     try:
+        remote.seed_prefix(prefix if prefix is not None else remote.fetch(0, 1024 * 1024 - 1))
         product = inspect_and_extract(remote, lead_hours, sounding=True) if sounding else inspect_and_extract(remote, lead_hours)
     finally:
         remote.close()
+    if reference_time is not None and parse_time(product['reference_time']) != reference:
+        raise ProbeError('NetCDF reference time does not match the requested cycle.')
     product['retrieved_at'] = utc(datetime.now(timezone.utc).isoformat())
     product['remote_access'] = {'method': 'HTTP Range + h5py fileobj; compressed chunks decompressed locally',
                                 'grid_api_parameter_names': [item['name'] for item in grid['parameters']],
                                 'grid_api_latest_reference_time': grid.get('last_forecast_reftime'),
                                 'http_requests': client.requests, 'body_bytes_transferred': client.bytes,
                                 'ranges': client.range_log,
+                                'cache_hits': cache.hits if cache is not None else 0,
+                                'cache_bytes_reused': cache.reused_bytes if cache is not None else 0,
                                 'hard_limits': {'body_bytes': MAX_TOTAL, 'requests': MAX_REQUESTS, 'range_bytes': MAX_RANGE, 'decoded_chunk_bytes': MAX_DECODED_CHUNK}}
     return product
 
