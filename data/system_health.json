@@ -2,8 +2,8 @@
   "schema_version": 2,
   "station": 14015,
   "station_name": "Ljubljana",
-  "checked_at": "2026-12-20T19:22:10Z",
-  "status": "attention",
+  "checked_at": "2026-12-21T00:25:51Z",
+  "status": "warning",
   "checks": [
     {
       "id": "obs_00",
@@ -79,11 +79,11 @@
       "upcoming_due_at": "2026-12-21T07:00:00Z",
       "source": "models/claef/latest/00/sounding.json",
       "status": "ok",
-      "actual_valid": "2026-12-20T00:00:00Z",
+      "actual_valid": "2026-12-21T00:00:00Z",
       "detail": "Published +12 h forecast covers the expected term",
       "issue_code": null,
       "cause": null,
-      "github_actions_status": "error"
+      "github_actions_status": "warning"
     },
     {
       "id": "claef_sounding_12",
@@ -99,7 +99,7 @@
       "detail": "Published +12 h forecast covers the expected term",
       "issue_code": null,
       "cause": null,
-      "github_actions_status": "error"
+      "github_actions_status": "warning"
     },
     {
       "id": "claef_point",
@@ -109,8 +109,8 @@
       "expected_valid": null,
       "source": "models/claef/latest/status.json",
       "status": "ok",
-      "actual_valid": "2026-12-20T09:00:00Z",
-      "age_hours": 10.37,
+      "actual_valid": "2026-12-20T15:00:00Z",
+      "age_hours": 9.43,
       "detail": "Recently retrieved point forecast",
       "reported_error": null,
       "issue_code": null,
@@ -127,47 +127,38 @@
     "error": 0
   },
   "archive": {
-    "window_start": "2026-12-13T19:22:10Z",
-    "window_end": "2026-12-20T19:22:10Z",
+    "window_start": "2026-12-14T00:25:51Z",
+    "window_end": "2026-12-21T00:25:51Z",
     "days": 7,
     "status": "warning",
     "streams": [
       {
         "kind": "obs",
-        "expected": 14,
-        "available": 14,
+        "expected": 13,
+        "available": 13,
         "missing": 0,
         "invalid": 0,
         "status": "ok"
       },
       {
         "kind": "icon_d2",
-        "expected": 14,
-        "available": 14,
+        "expected": 13,
+        "available": 13,
         "missing": 0,
         "invalid": 0,
         "status": "ok"
       },
       {
         "kind": "claef_sounding",
-        "expected": 14,
+        "expected": 13,
         "available": 12,
-        "missing": 2,
+        "missing": 1,
         "invalid": 0,
         "status": "warning"
       }
     ],
-    "gap_count": 2,
+    "gap_count": 1,
     "gaps": [
-      {
-        "kind": "claef_sounding",
-        "slot": "00",
-        "valid_time": "2026-12-14T00:00:00Z",
-        "expected_run_time": "2026-12-13T12:00:00Z",
-        "file": "models/claef/2026121312/ljlm_f012.json",
-        "issue_code": "archive_file_missing",
-        "cause": "undetermined"
-      },
       {
         "kind": "claef_sounding",
         "slot": "12",
@@ -181,7 +172,7 @@
     "note": "Gaps refer to local published archive files; origin/source causality is not inferred."
   },
   "github_actions": {
-    "status": "error",
+    "status": "warning",
     "workflows": [
       {
         "id": "obs",
@@ -236,12 +227,12 @@
         "name": "C-LAEF +12 h",
         "workflow": "update-claef-sounding.yml",
         "latest_run": {
-          "id": 50649019546,
-          "created_at": "2026-12-20T16:15:48Z",
-          "conclusion": "failure",
+          "id": 50677045900,
+          "created_at": "2026-12-20T20:38:45Z",
+          "conclusion": "success",
           "status": "completed",
-          "url": "https://github.com/sterblaz-hash/ljlm-sounding/actions/runs/50649019546",
-          "event": "workflow_dispatch"
+          "url": "https://github.com/sterblaz-hash/ljlm-sounding/actions/runs/50677045900",
+          "event": "schedule"
         },
         "recent_failures": [
           {
@@ -262,14 +253,14 @@
           }
         ],
         "last_success": {
-          "id": 50616872902,
-          "created_at": "2026-12-20T11:04:13Z",
+          "id": 50677045900,
+          "created_at": "2026-12-20T20:38:45Z",
           "conclusion": "success",
           "status": "completed",
-          "url": "https://github.com/sterblaz-hash/ljlm-sounding/actions/runs/50616872902",
+          "url": "https://github.com/sterblaz-hash/ljlm-sounding/actions/runs/50677045900",
           "event": "schedule"
         },
-        "status": "error",
+        "status": "warning",
         "detail": "Run result only; individual job logs not inspected"
       },
       {
@@ -277,20 +268,20 @@
         "name": "C-LAEF point",
         "workflow": "update-claef-point.yml",
         "latest_run": {
-          "id": 50664558297,
-          "created_at": "2026-12-20T18:40:27Z",
+          "id": 50689544381,
+          "created_at": "2026-12-20T22:37:05Z",
           "conclusion": "success",
           "status": "completed",
-          "url": "https://github.com/sterblaz-hash/ljlm-sounding/actions/runs/50664558297",
+          "url": "https://github.com/sterblaz-hash/ljlm-sounding/actions/runs/50689544381",
           "event": "schedule"
         },
         "recent_failures": [],
         "last_success": {
-          "id": 50664558297,
-          "created_at": "2026-12-20T18:40:27Z",
+          "id": 50689544381,
+          "created_at": "2026-12-20T22:37:05Z",
           "conclusion": "success",
           "status": "completed",
-          "url": "https://github.com/sterblaz-hash/ljlm-sounding/actions/runs/50664558297",
+          "url": "https://github.com/sterblaz-hash/ljlm-sounding/actions/runs/50689544381",
           "event": "schedule"
         },
         "status": "ok",
