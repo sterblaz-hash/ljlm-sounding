@@ -1,17 +1,17 @@
 {
   "version": 1,
   "station": 14015,
-  "valid_time": "2026-12-22T00:00:00Z",
-  "observation_sounding_id": "20261222_00",
+  "valid_time": "2026-12-23T00:00:00Z",
+  "observation_sounding_id": "20261223_00",
   "models": {
     "ICON-D2": {
-      "sounding_id": "icon-d2_2026122112_f012",
-      "run_time": "2026-12-21T12:00:00Z",
+      "sounding_id": "icon-d2_2026122212_f012",
+      "run_time": "2026-12-22T12:00:00Z",
       "lead_hours": 12
     },
     "C-LAEF": {
-      "sounding_id": "claef_2026122112_f012",
-      "run_time": "2026-12-21T12:00:00Z",
+      "sounding_id": "claef_2026122212_f012",
+      "run_time": "2026-12-22T12:00:00Z",
       "lead_hours": 12
     }
   },
@@ -20,28 +20,28 @@
       "pressure_hpa": 925,
       "values": {
         "OBS": {
-          "temperature_c": 5.882510944763555,
-          "dewpoint_c": 5.035002432169679,
-          "relative_humidity_pct": 94.27493919575804,
-          "height_m": 703.4987839151605,
-          "u_ms": 0.2970956044783621,
-          "v_ms": -1.8757493077969907
+          "temperature_c": 3.518173563099292,
+          "dewpoint_c": 2.46,
+          "relative_humidity_pct": 92.74550957933805,
+          "height_m": 769.3622605165486,
+          "u_ms": 1.823000826634352,
+          "v_ms": -1.3417520473800637
         },
         "ICON-D2": {
-          "temperature_c": 5.2440264982411,
-          "dewpoint_c": 4.991497315876132,
-          "relative_humidity_pct": 98.25554212153874,
-          "height_m": 696.5102645001016,
-          "u_ms": -0.5528825363140298,
-          "v_ms": -1.8461925530526855
+          "temperature_c": 3.9857613293295877,
+          "dewpoint_c": 2.1818801941615393,
+          "relative_humidity_pct": 88.01162498137425,
+          "height_m": 766.3077792044065,
+          "u_ms": 4.018169456686168,
+          "v_ms": 0.8279307860157558
         },
         "C-LAEF": {
-          "temperature_c": 5.061126708984375,
-          "dewpoint_c": 4.8591893305414855,
-          "relative_humidity_pct": 98.60340881347656,
-          "height_m": 697.5544018599625,
-          "u_ms": -3.423564910888672,
-          "v_ms": 0.8040094375610352
+          "temperature_c": 3.662261962890625,
+          "dewpoint_c": 1.8301426056982406,
+          "relative_humidity_pct": 87.81720733642578,
+          "height_m": 764.806727529916,
+          "u_ms": 5.088388442993164,
+          "v_ms": 1.2548656463623047
         }
       },
       "source_methods": {
@@ -51,22 +51,22 @@
       },
       "model_minus_obs": {
         "ICON-D2": {
-          "temperature_c": -0.6384844465224555,
-          "dewpoint_c": -0.04350511629354692,
-          "relative_humidity_pct": 3.980602925780701,
-          "height_m": -6.988519415058931,
-          "u_ms": -0.8499781407923919,
-          "v_ms": 0.02955675474430519,
-          "wind_vector_error_ms": 0.8504918821340426
+          "temperature_c": 0.46758776623029563,
+          "dewpoint_c": -0.27811980583846063,
+          "relative_humidity_pct": -4.733884597963794,
+          "height_m": -3.0544813121421157,
+          "u_ms": 2.1951686300518163,
+          "v_ms": 2.1696828333958194,
+          "wind_vector_error_ms": 3.086468679882574
         },
         "C-LAEF": {
-          "temperature_c": -0.8213842357791803,
-          "dewpoint_c": -0.17581310162819364,
-          "relative_humidity_pct": 4.328469617718525,
-          "height_m": -5.944382055198048,
-          "u_ms": -3.720660515367034,
-          "v_ms": 2.6797587453580256,
-          "wind_vector_error_ms": 4.585239536156656
+          "temperature_c": 0.14408839979133292,
+          "dewpoint_c": -0.6298573943017594,
+          "relative_humidity_pct": -4.928302242912267,
+          "height_m": -4.55553298663267,
+          "u_ms": 3.265387616358812,
+          "v_ms": 2.5966176937423686,
+          "wind_vector_error_ms": 4.171951549637821
         }
       }
     },
@@ -74,53 +74,53 @@
       "pressure_hpa": 850,
       "values": {
         "OBS": {
-          "temperature_c": null,
-          "dewpoint_c": null,
-          "relative_humidity_pct": null,
-          "height_m": null,
-          "u_ms": null,
-          "v_ms": null
+          "temperature_c": -1.42,
+          "dewpoint_c": -1.55,
+          "relative_humidity_pct": 99.0,
+          "height_m": 1451.0,
+          "u_ms": 4.207740926237356,
+          "v_ms": -1.2864355007800417
         },
         "ICON-D2": {
-          "temperature_c": 1.4656151556298227,
-          "dewpoint_c": 0.5373411217662538,
-          "relative_humidity_pct": 93.56341055019381,
-          "height_m": 1383.7579486058899,
-          "u_ms": -1.395860275435548,
-          "v_ms": -0.9187685184779233
+          "temperature_c": 0.1349661517298158,
+          "dewpoint_c": -2.7005019766700027,
+          "relative_humidity_pct": 81.22020808473454,
+          "height_m": 1449.281421822369,
+          "u_ms": 3.508242422764989,
+          "v_ms": -1.4595267384834623
         },
         "C-LAEF": {
-          "temperature_c": 1.08428955078125,
-          "dewpoint_c": 0.5972237723209708,
-          "relative_humidity_pct": 96.55297088623047,
-          "height_m": 1383.2226370307394,
-          "u_ms": -4.251699447631836,
-          "v_ms": -1.2723674774169922
+          "temperature_c": 1.081390380859375,
+          "dewpoint_c": -3.6085097919792943,
+          "relative_humidity_pct": 70.91394805908203,
+          "height_m": 1448.289394186598,
+          "u_ms": 2.963534355163574,
+          "v_ms": -2.842113494873047
         }
       },
       "source_methods": {
-        "OBS": "outside_native_pressure_range",
+        "OBS": "native_exact_pressure",
         "ICON-D2": "log_pressure_adjacent_native_rows",
         "C-LAEF": "native_exact_pressure"
       },
       "model_minus_obs": {
         "ICON-D2": {
-          "temperature_c": null,
-          "dewpoint_c": null,
-          "relative_humidity_pct": null,
-          "height_m": null,
-          "u_ms": null,
-          "v_ms": null,
-          "wind_vector_error_ms": null
+          "temperature_c": 1.5549661517298157,
+          "dewpoint_c": -1.1505019766700026,
+          "relative_humidity_pct": -17.779791915265463,
+          "height_m": -1.7185781776308886,
+          "u_ms": -0.6994985034723675,
+          "v_ms": -0.1730912377034206,
+          "wind_vector_error_ms": 0.7205960955554671
         },
         "C-LAEF": {
-          "temperature_c": null,
-          "dewpoint_c": null,
-          "relative_humidity_pct": null,
-          "height_m": null,
-          "u_ms": null,
-          "v_ms": null,
-          "wind_vector_error_ms": null
+          "temperature_c": 2.501390380859375,
+          "dewpoint_c": -2.0585097919792945,
+          "relative_humidity_pct": -28.08605194091797,
+          "height_m": -2.710605813402026,
+          "u_ms": -1.2442065710737822,
+          "v_ms": -1.5556779940930052,
+          "wind_vector_error_ms": 1.9920301234691244
         }
       }
     },
@@ -128,53 +128,53 @@
       "pressure_hpa": 700,
       "values": {
         "OBS": {
-          "temperature_c": null,
-          "dewpoint_c": null,
-          "relative_humidity_pct": null,
-          "height_m": null,
-          "u_ms": null,
-          "v_ms": null
+          "temperature_c": -8.46,
+          "dewpoint_c": -15.8,
+          "relative_humidity_pct": 55.4,
+          "height_m": 2984.0,
+          "u_ms": -0.03490481287456702,
+          "v_ms": -1.9996953903127825
         },
         "ICON-D2": {
-          "temperature_c": -8.759429545352713,
-          "dewpoint_c": -10.19921405547728,
-          "relative_humidity_pct": 89.73103730387214,
-          "height_m": 2918.99801989143,
-          "u_ms": -2.8463416571922284,
-          "v_ms": 4.686675612641796
+          "temperature_c": -8.998685948638853,
+          "dewpoint_c": -13.91377598757285,
+          "relative_humidity_pct": 67.49280943562475,
+          "height_m": 2980.298772158385,
+          "u_ms": 0.012883861935242075,
+          "v_ms": -3.9813824367741804
         },
         "C-LAEF": {
-          "temperature_c": -7.26837158203125,
-          "dewpoint_c": -15.327890029993315,
-          "relative_humidity_pct": 52.56916427612305,
-          "height_m": 2920.036642864791,
-          "u_ms": -2.3489551544189453,
-          "v_ms": 3.462432861328125
+          "temperature_c": -8.645416259765625,
+          "dewpoint_c": -14.026656540613708,
+          "relative_humidity_pct": 65.08873748779297,
+          "height_m": 2983.171217044047,
+          "u_ms": 0.9923958778381348,
+          "v_ms": -3.545095443725586
         }
       },
       "source_methods": {
-        "OBS": "outside_native_pressure_range",
+        "OBS": "native_exact_pressure",
         "ICON-D2": "log_pressure_adjacent_native_rows",
         "C-LAEF": "native_exact_pressure"
       },
       "model_minus_obs": {
         "ICON-D2": {
-          "temperature_c": null,
-          "dewpoint_c": null,
-          "relative_humidity_pct": null,
-          "height_m": null,
-          "u_ms": null,
-          "v_ms": null,
-          "wind_vector_error_ms": null
+          "temperature_c": -0.538685948638852,
+          "dewpoint_c": 1.8862240124271512,
+          "relative_humidity_pct": 12.092809435624751,
+          "height_m": -3.7012278416150366,
+          "u_ms": 0.0477886748098091,
+          "v_ms": -1.9816870464613978,
+          "wind_vector_error_ms": 1.982263178176141
         },
         "C-LAEF": {
-          "temperature_c": null,
-          "dewpoint_c": null,
-          "relative_humidity_pct": null,
-          "height_m": null,
-          "u_ms": null,
-          "v_ms": null,
-          "wind_vector_error_ms": null
+          "temperature_c": -0.18541625976562415,
+          "dewpoint_c": 1.7733434593862931,
+          "relative_humidity_pct": 9.68873748779297,
+          "height_m": -0.8287829559531019,
+          "u_ms": 1.0273006907127018,
+          "v_ms": -1.5454000534128034,
+          "wind_vector_error_ms": 1.8556961050309637
         }
       }
     },
@@ -182,53 +182,53 @@
       "pressure_hpa": 500,
       "values": {
         "OBS": {
-          "temperature_c": null,
-          "dewpoint_c": null,
-          "relative_humidity_pct": null,
-          "height_m": null,
-          "u_ms": null,
-          "v_ms": null
+          "temperature_c": -26.87,
+          "dewpoint_c": -35.76,
+          "relative_humidity_pct": 42.8,
+          "height_m": 5501.0,
+          "u_ms": -2.017364762586884,
+          "v_ms": -6.598502816144945
         },
         "ICON-D2": {
-          "temperature_c": -26.23021163069921,
-          "dewpoint_c": -31.708593101808802,
-          "relative_humidity_pct": 60.05719452274402,
-          "height_m": 5446.511420091193,
-          "u_ms": 0.624486724022399,
-          "v_ms": 11.996437779675205
+          "temperature_c": -27.13082575398868,
+          "dewpoint_c": -37.32709585117131,
+          "relative_humidity_pct": 37.981067709263904,
+          "height_m": 5495.071980912866,
+          "u_ms": -2.1230373138256335,
+          "v_ms": -7.043977717593287
         },
         "C-LAEF": {
-          "temperature_c": -26.544174194335938,
-          "dewpoint_c": -30.26498142785334,
-          "relative_humidity_pct": 70.75137329101562,
-          "height_m": 5444.227418384464,
-          "u_ms": 2.746718406677246,
-          "v_ms": 13.294456481933594
+          "temperature_c": -27.99774169921875,
+          "dewpoint_c": -36.659304581311645,
+          "relative_humidity_pct": 43.34375,
+          "height_m": 5495.84696672666,
+          "u_ms": -4.5579118728637695,
+          "v_ms": -6.182708740234375
         }
       },
       "source_methods": {
-        "OBS": "outside_native_pressure_range",
+        "OBS": "native_exact_pressure",
         "ICON-D2": "log_pressure_adjacent_native_rows",
         "C-LAEF": "native_exact_pressure"
       },
       "model_minus_obs": {
         "ICON-D2": {
-          "temperature_c": null,
-          "dewpoint_c": null,
-          "relative_humidity_pct": null,
-          "height_m": null,
-          "u_ms": null,
-          "v_ms": null,
-          "wind_vector_error_ms": null
+          "temperature_c": -0.26082575398868,
+          "dewpoint_c": -1.5670958511713096,
+          "relative_humidity_pct": -4.818932290736093,
+          "height_m": -5.928019087134089,
+          "u_ms": -0.10567255123874952,
+          "v_ms": -0.4454749014483417,
+          "wind_vector_error_ms": 0.45783684419858117
         },
         "C-LAEF": {
-          "temperature_c": null,
-          "dewpoint_c": null,
-          "relative_humidity_pct": null,
-          "height_m": null,
-          "u_ms": null,
-          "v_ms": null,
-          "wind_vector_error_ms": null
+          "temperature_c": -1.127741699218749,
+          "dewpoint_c": -0.8993045813116467,
+          "relative_humidity_pct": 0.5437500000000028,
+          "height_m": -5.153033273340043,
+          "u_ms": -2.5405471102768855,
+          "v_ms": 0.41579407591057027,
+          "wind_vector_error_ms": 2.5743473606136678
         }
       }
     },
@@ -236,53 +236,53 @@
       "pressure_hpa": 300,
       "values": {
         "OBS": {
-          "temperature_c": null,
-          "dewpoint_c": null,
-          "relative_humidity_pct": null,
-          "height_m": null,
-          "u_ms": null,
-          "v_ms": null
+          "temperature_c": -48.71,
+          "dewpoint_c": -67.44,
+          "relative_humidity_pct": 9.8,
+          "height_m": 8976.0,
+          "u_ms": 6.746998781321714,
+          "v_ms": -11.228891639197668
         },
         "ICON-D2": {
-          "temperature_c": -53.380084403855946,
-          "dewpoint_c": -57.71721616920874,
-          "relative_humidity_pct": 59.40597427276845,
-          "height_m": 8927.752083425159,
-          "u_ms": -3.4987669287127257,
-          "v_ms": 28.74643303214146
+          "temperature_c": -48.8339751599638,
+          "dewpoint_c": -68.02060486727663,
+          "relative_humidity_pct": 9.21651969628445,
+          "height_m": 8969.822735697182,
+          "u_ms": 6.168926780441105,
+          "v_ms": -8.62592208189534
         },
         "C-LAEF": {
-          "temperature_c": -52.04676818847656,
-          "dewpoint_c": -52.781787056927435,
-          "relative_humidity_pct": 91.70024871826172,
-          "height_m": 8931.46805993892,
-          "u_ms": -2.9729604721069336,
-          "v_ms": 33.163658142089844
+          "temperature_c": -49.11329650878906,
+          "dewpoint_c": -61.25125728379636,
+          "relative_humidity_pct": 22.88129234313965,
+          "height_m": 8975.480764328287,
+          "u_ms": 7.195448875427246,
+          "v_ms": -13.604499816894531
         }
       },
       "source_methods": {
-        "OBS": "outside_native_pressure_range",
+        "OBS": "native_exact_pressure",
         "ICON-D2": "log_pressure_adjacent_native_rows",
         "C-LAEF": "native_exact_pressure"
       },
       "model_minus_obs": {
         "ICON-D2": {
-          "temperature_c": null,
-          "dewpoint_c": null,
-          "relative_humidity_pct": null,
-          "height_m": null,
-          "u_ms": null,
-          "v_ms": null,
-          "wind_vector_error_ms": null
+          "temperature_c": -0.12397515996379838,
+          "dewpoint_c": -0.5806048672766337,
+          "relative_humidity_pct": -0.5834803037155503,
+          "height_m": -6.177264302818003,
+          "u_ms": -0.5780720008806082,
+          "v_ms": 2.6029695573023286,
+          "wind_vector_error_ms": 2.666386647589728
         },
         "C-LAEF": {
-          "temperature_c": null,
-          "dewpoint_c": null,
-          "relative_humidity_pct": null,
-          "height_m": null,
-          "u_ms": null,
-          "v_ms": null,
-          "wind_vector_error_ms": null
+          "temperature_c": -0.40329650878906165,
+          "dewpoint_c": 6.188742716203635,
+          "relative_humidity_pct": 13.081292343139648,
+          "height_m": -0.5192356717125222,
+          "u_ms": 0.4484500941055325,
+          "v_ms": -2.375608177696863,
+          "wind_vector_error_ms": 2.417565242313736
         }
       }
     }
@@ -291,47 +291,47 @@
     "OBS": {
       "source_method": "highest_pressure_native_row",
       "row": {
-        "pressure_hpa": 971.7,
+        "pressure_hpa": 980.0,
         "height_m": 299.0,
-        "temperature_c": 7.77,
-        "dewpoint_c": 6.66,
-        "relative_humidity_pct": 92.7,
-        "potential_temperature_k": 283.23,
-        "equivalent_potential_temperature_k": 300.89,
-        "wind_speed_ms": 0.9,
-        "wind_direction_deg": 262.0
+        "temperature_c": 5.05,
+        "dewpoint_c": 3.86,
+        "relative_humidity_pct": 92.0,
+        "potential_temperature_k": 279.81,
+        "equivalent_potential_temperature_k": 294.1,
+        "wind_speed_ms": 1.7,
+        "wind_direction_deg": 359.0
       }
     },
     "ICON-D2": {
       "source_method": "highest_pressure_native_row",
       "row": {
         "model_level": 65,
-        "pressure_hpa": 970.514,
-        "temperature_c": 5.805,
-        "dewpoint_c": 5.799,
-        "specific_humidity_gkg": 5.9293,
-        "potential_temperature_k": 281.35,
-        "equivalent_potential_temperature_k": 297.897,
-        "u_ms": -0.55,
-        "v_ms": -0.394,
-        "wind_speed_ms": 0.676,
-        "wind_direction_deg": 54.38,
+        "pressure_hpa": 979.236,
+        "temperature_c": 3.309,
+        "dewpoint_c": 3.298,
+        "specific_humidity_gkg": 4.9307,
+        "potential_temperature_k": 278.122,
+        "equivalent_potential_temperature_k": 291.78,
+        "u_ms": 0.3,
+        "v_ms": -0.312,
+        "wind_speed_ms": 0.433,
+        "wind_direction_deg": 316.13,
         "height_m": 303.08,
-        "relative_humidity_pct": 99.96
+        "relative_humidity_pct": 99.92
       }
     },
     "C-LAEF": {
       "source_method": "explicit_model_surface",
       "row": {
-        "pressure_hpa": 971.45703125,
+        "pressure_hpa": 980.18125,
         "height_m": 295.66716407042674,
-        "temperature_c": 6.642822265625,
-        "dewpoint_c": 5.46366379636062,
-        "relative_humidity_pct": 92.18191528320312,
-        "u_ms": 0.41091156005859375,
-        "v_ms": -1.2257471084594727,
-        "wind_speed_ms": 1.2927893425019197,
-        "wind_direction_deg": 341.4671199133181,
+        "temperature_c": 1.545074462890625,
+        "dewpoint_c": 1.3200191259123677,
+        "relative_humidity_pct": 98.39993286132812,
+        "u_ms": 0.29922962188720703,
+        "v_ms": 0.2921476364135742,
+        "wind_speed_ms": 0.41819685326027844,
+        "wind_direction_deg": 225.68610768687265,
         "omega_pa_s": null,
         "below_model_surface": false,
         "level_type": "model_surface",
@@ -347,5 +347,5 @@
     "surface": "separate native rows; no surface bias",
     "plot": "native T/Td samples; C-LAEF dotted with native markers; no dense resampling"
   },
-  "generated_at": "2026-12-22T07:39:01.200772Z"
+  "generated_at": "2026-12-23T00:30:35.290921Z"
 }
