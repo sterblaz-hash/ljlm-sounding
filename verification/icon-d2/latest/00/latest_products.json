@@ -2,15 +2,15 @@
   "version": 1,
   "station": 14015,
   "station_name": "Ljubljana",
-  "valid_time": "2026-12-24T00:00:00Z",
-  "verification_date": "2026-12-24",
+  "valid_time": "2026-12-25T00:00:00Z",
+  "verification_date": "2026-12-25",
   "verification_term": "00",
-  "observation_sounding_id": "20261224_00",
-  "model_sounding_id": "icon-d2_2026122312_f012",
+  "observation_sounding_id": "20261225_00",
+  "model_sounding_id": "icon-d2_2026122412_f012",
   "model": "ICON-D2",
-  "model_run_time": "2026-12-23T12:00:00Z",
+  "model_run_time": "2026-12-24T12:00:00Z",
   "lead_hours": 12,
-  "rendered_at": "2026-12-24T12:29:59.885722Z",
+  "rendered_at": "2026-12-25T00:30:00.325526Z",
   "skewt_overlay": "verification/icon-d2/latest/00/skewt_overlay.png",
-  "archive_skewt_overlay": "verification/icon-d2/2026/12/20261224_00_skewt_overlay.png"
+  "archive_skewt_overlay": "verification/icon-d2/2026/12/20261225_00_skewt_overlay.png"
 }
