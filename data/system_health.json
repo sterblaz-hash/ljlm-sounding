@@ -2,8 +2,8 @@
   "schema_version": 2,
   "station": 14015,
   "station_name": "Ljubljana",
-  "checked_at": "2026-12-26T17:42:19Z",
-  "status": "attention",
+  "checked_at": "2026-12-26T21:56:11Z",
+  "status": "warning",
   "checks": [
     {
       "id": "obs_00",
@@ -47,7 +47,7 @@
       "upcoming_due_at": "2026-12-27T04:00:00Z",
       "source": "models/icon-d2/latest/00/sounding.json",
       "status": "ok",
-      "actual_valid": "2026-12-26T00:00:00Z",
+      "actual_valid": "2026-12-27T00:00:00Z",
       "detail": "Published +12 h forecast covers the expected term",
       "issue_code": null,
       "cause": null,
@@ -79,27 +79,27 @@
       "upcoming_due_at": "2026-12-27T07:00:00Z",
       "source": "models/claef/latest/00/sounding.json",
       "status": "ok",
-      "actual_valid": "2026-12-26T00:00:00Z",
+      "actual_valid": "2026-12-27T00:00:00Z",
       "detail": "Published +12 h forecast covers the expected term",
       "issue_code": null,
       "cause": null,
-      "github_actions_status": "error"
+      "github_actions_status": "warning"
     },
     {
       "id": "claef_sounding_12",
       "name": "C-LAEF +12 h · 12 UTC",
       "kind": "claef_sounding",
       "slot": "12",
-      "expected_valid": "2026-12-25T12:00:00Z",
-      "upcoming_valid": "2026-12-26T12:00:00Z",
-      "upcoming_due_at": "2026-12-26T19:00:00Z",
+      "expected_valid": "2026-12-26T12:00:00Z",
+      "upcoming_valid": "2026-12-27T12:00:00Z",
+      "upcoming_due_at": "2026-12-27T19:00:00Z",
       "source": "models/claef/latest/12/sounding.json",
       "status": "ok",
       "actual_valid": "2026-12-26T12:00:00Z",
       "detail": "Published +12 h forecast covers the expected term",
       "issue_code": null,
       "cause": null,
-      "github_actions_status": "error"
+      "github_actions_status": "warning"
     },
     {
       "id": "claef_point",
@@ -109,8 +109,8 @@
       "expected_valid": null,
       "source": "models/claef/latest/status.json",
       "status": "ok",
-      "actual_valid": "2026-12-26T09:00:00Z",
-      "age_hours": 8.71,
+      "actual_valid": "2026-12-26T12:00:00Z",
+      "age_hours": 9.94,
       "detail": "Recently retrieved point forecast",
       "reported_error": null,
       "issue_code": null,
@@ -127,8 +127,8 @@
     "error": 0
   },
   "archive": {
-    "window_start": "2026-12-19T17:42:19Z",
-    "window_end": "2026-12-26T17:42:19Z",
+    "window_start": "2026-12-19T21:56:11Z",
+    "window_end": "2026-12-26T21:56:11Z",
     "days": 7,
     "status": "ok",
     "streams": [
@@ -150,8 +150,8 @@
       },
       {
         "kind": "claef_sounding",
-        "expected": 13,
-        "available": 13,
+        "expected": 14,
+        "available": 14,
         "missing": 0,
         "invalid": 0,
         "status": "ok"
@@ -162,28 +162,28 @@
     "note": "Gaps refer to local published archive files; origin/source causality is not inferred."
   },
   "github_actions": {
-    "status": "error",
+    "status": "warning",
     "workflows": [
       {
         "id": "obs",
         "name": "OBS Ljubljana",
         "workflow": "update-sounding.yml",
         "latest_run": {
-          "id": 51947454178,
-          "created_at": "2026-12-26T12:25:50Z",
+          "id": 51988009159,
+          "created_at": "2026-12-26T18:12:58Z",
           "conclusion": "success",
           "status": "completed",
-          "url": "https://github.com/sterblaz-hash/ljlm-sounding/actions/runs/51947454178",
-          "event": "workflow_dispatch"
+          "url": "https://github.com/sterblaz-hash/ljlm-sounding/actions/runs/51988009159",
+          "event": "schedule"
         },
         "recent_failures": [],
         "last_success": {
-          "id": 51947454178,
-          "created_at": "2026-12-26T12:25:50Z",
+          "id": 51988009159,
+          "created_at": "2026-12-26T18:12:58Z",
           "conclusion": "success",
           "status": "completed",
-          "url": "https://github.com/sterblaz-hash/ljlm-sounding/actions/runs/51947454178",
-          "event": "workflow_dispatch"
+          "url": "https://github.com/sterblaz-hash/ljlm-sounding/actions/runs/51988009159",
+          "event": "schedule"
         },
         "status": "ok",
         "detail": "Run result only; individual job logs not inspected"
@@ -193,20 +193,20 @@
         "name": "ICON-D2 +12 h",
         "workflow": "update-icon-d2-forecast.yml",
         "latest_run": {
-          "id": 51914950668,
-          "created_at": "2026-12-26T07:22:22Z",
+          "id": 51987855647,
+          "created_at": "2026-12-26T18:11:43Z",
           "conclusion": "success",
           "status": "completed",
-          "url": "https://github.com/sterblaz-hash/ljlm-sounding/actions/runs/51914950668",
+          "url": "https://github.com/sterblaz-hash/ljlm-sounding/actions/runs/51987855647",
           "event": "schedule"
         },
         "recent_failures": [],
         "last_success": {
-          "id": 51914950668,
-          "created_at": "2026-12-26T07:22:22Z",
+          "id": 51987855647,
+          "created_at": "2026-12-26T18:11:43Z",
           "conclusion": "success",
           "status": "completed",
-          "url": "https://github.com/sterblaz-hash/ljlm-sounding/actions/runs/51914950668",
+          "url": "https://github.com/sterblaz-hash/ljlm-sounding/actions/runs/51987855647",
           "event": "schedule"
         },
         "status": "ok",
@@ -217,12 +217,12 @@
         "name": "C-LAEF +12 h",
         "workflow": "update-claef-sounding.yml",
         "latest_run": {
-          "id": 51973253959,
-          "created_at": "2026-12-26T16:10:52Z",
-          "conclusion": "failure",
+          "id": 52008123097,
+          "created_at": "2026-12-26T21:01:48Z",
+          "conclusion": "success",
           "status": "completed",
-          "url": "https://github.com/sterblaz-hash/ljlm-sounding/actions/runs/51973253959",
-          "event": "workflow_dispatch"
+          "url": "https://github.com/sterblaz-hash/ljlm-sounding/actions/runs/52008123097",
+          "event": "schedule"
         },
         "recent_failures": [
           {
@@ -232,25 +232,17 @@
             "status": "completed",
             "url": "https://github.com/sterblaz-hash/ljlm-sounding/actions/runs/51973253959",
             "event": "workflow_dispatch"
-          },
-          {
-            "id": 51774217512,
-            "created_at": "2026-12-25T10:58:55Z",
-            "conclusion": "failure",
-            "status": "completed",
-            "url": "https://github.com/sterblaz-hash/ljlm-sounding/actions/runs/51774217512",
-            "event": "schedule"
           }
         ],
         "last_success": {
-          "id": 51943847080,
-          "created_at": "2026-12-26T11:53:09Z",
+          "id": 52008123097,
+          "created_at": "2026-12-26T21:01:48Z",
           "conclusion": "success",
           "status": "completed",
-          "url": "https://github.com/sterblaz-hash/ljlm-sounding/actions/runs/51943847080",
+          "url": "https://github.com/sterblaz-hash/ljlm-sounding/actions/runs/52008123097",
           "event": "schedule"
         },
-        "status": "error",
+        "status": "warning",
         "detail": "Run result only; individual job logs not inspected"
       },
       {
@@ -258,21 +250,21 @@
         "name": "C-LAEF point",
         "workflow": "update-claef-point.yml",
         "latest_run": {
-          "id": 51975706603,
-          "created_at": "2026-12-26T16:30:59Z",
+          "id": 52002584402,
+          "created_at": "2026-12-26T20:14:31Z",
           "conclusion": "success",
           "status": "completed",
-          "url": "https://github.com/sterblaz-hash/ljlm-sounding/actions/runs/51975706603",
-          "event": "workflow_dispatch"
+          "url": "https://github.com/sterblaz-hash/ljlm-sounding/actions/runs/52002584402",
+          "event": "schedule"
         },
         "recent_failures": [],
         "last_success": {
-          "id": 51975706603,
-          "created_at": "2026-12-26T16:30:59Z",
+          "id": 52002584402,
+          "created_at": "2026-12-26T20:14:31Z",
           "conclusion": "success",
           "status": "completed",
-          "url": "https://github.com/sterblaz-hash/ljlm-sounding/actions/runs/51975706603",
-          "event": "workflow_dispatch"
+          "url": "https://github.com/sterblaz-hash/ljlm-sounding/actions/runs/52002584402",
+          "event": "schedule"
         },
         "status": "ok",
         "detail": "Run result only; individual job logs not inspected"
