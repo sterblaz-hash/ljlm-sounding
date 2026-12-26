@@ -1,25 +1,5 @@
 {
   "packages": {
-    "Z__C_EDZW_20261223065011_bda01%2Ctemp_bufr_999999_999999__MW_785.bin": {
-      "contains_ljlm": false,
-      "scanned_at": "2026-12-23T07:24:03.833916Z"
-    },
-    "Z__C_EDZW_20261223065800_bda01%2Ctemp_bufr_999999_999999__MW_786.bin": {
-      "contains_ljlm": false,
-      "scanned_at": "2026-12-23T07:24:02.770822Z"
-    },
-    "Z__C_EDZW_20261223070805_bda01%2Ctemp_bufr_999999_999999__MW_787.bin": {
-      "contains_ljlm": false,
-      "scanned_at": "2026-12-23T07:24:00.945318Z"
-    },
-    "Z__C_EDZW_20261223071310_bda01%2Ctemp_bufr_999999_999999__MW_788.bin": {
-      "contains_ljlm": false,
-      "scanned_at": "2026-12-23T07:23:59.530759Z"
-    },
-    "Z__C_EDZW_20261223072050_bda01%2Ctemp_bufr_999999_999999__MW_789.bin": {
-      "contains_ljlm": false,
-      "scanned_at": "2026-12-23T12:27:25.797790Z"
-    },
     "Z__C_EDZW_20261223073210_bda01%2Ctemp_bufr_999999_999999__MW_790.bin": {
       "contains_ljlm": false,
       "scanned_at": "2026-12-23T12:27:25.232252Z"
@@ -2325,8 +2305,28 @@
     "Z__C_EDZW_20261226063403_bda01%2Ctemp_bufr_999999_999999__MW_374.bin": {
       "contains_ljlm": false,
       "scanned_at": "2026-12-26T06:48:02.183086Z"
+    },
+    "Z__C_EDZW_20261226064303_bda01%2Ctemp_bufr_999999_999999__MW_375.bin": {
+      "contains_ljlm": false,
+      "scanned_at": "2026-12-26T07:25:09.782419Z"
+    },
+    "Z__C_EDZW_20261226065010_bda01%2Ctemp_bufr_999999_999999__MW_376.bin": {
+      "contains_ljlm": false,
+      "scanned_at": "2026-12-26T07:25:08.274799Z"
+    },
+    "Z__C_EDZW_20261226065800_bda01%2Ctemp_bufr_999999_999999__MW_377.bin": {
+      "contains_ljlm": false,
+      "scanned_at": "2026-12-26T07:25:07.338426Z"
+    },
+    "Z__C_EDZW_20261226070401_bda01%2Ctemp_bufr_999999_999999__MW_378.bin": {
+      "contains_ljlm": false,
+      "scanned_at": "2026-12-26T07:25:06.092549Z"
+    },
+    "Z__C_EDZW_20261226071301_bda01%2Ctemp_bufr_999999_999999__MW_379.bin": {
+      "contains_ljlm": false,
+      "scanned_at": "2026-12-26T07:25:04.593933Z"
     }
   },
-  "updated_at": "2026-12-26T06:48:15.196377Z",
+  "updated_at": "2026-12-26T07:25:09.782644Z",
   "version": 1
 }
