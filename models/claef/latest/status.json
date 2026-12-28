@@ -1,1 +1,1 @@
-{"status":"ok","model_reference_time":"2026-12-28T06:00:00Z","retrieved_at":"2026-12-28T13:46:40.065870Z","forecast_hour_count":61}
+{"status":"warning","model_reference_time":"2026-12-28T06:00:00Z","retrieved_at":"2026-12-28T13:46:40.065870Z","forecast_hour_count":61,"attempted_at":"2026-12-28T16:31:43.460457Z","message":"GeoSphere request failed after 3 attempts: The read operation timed out","previous_forecast_preserved":true}
