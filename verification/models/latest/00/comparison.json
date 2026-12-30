@@ -20,20 +20,20 @@
       "pressure_hpa": 925,
       "values": {
         "OBS": {
-          "temperature_c": 6.665008107524083,
-          "dewpoint_c": 2.6000032430096334,
-          "relative_humidity_pct": 75.22497567742775,
-          "height_m": 823.9993513980734,
+          "temperature_c": 6.66500810752398,
+          "dewpoint_c": 2.600003243009592,
+          "relative_humidity_pct": 75.22497567742806,
+          "height_m": 823.9993513980816,
           "u_ms": 10.496841528660644,
           "v_ms": 1.4752348701766977
         },
         "ICON-D2": {
-          "temperature_c": 4.077361281265024,
-          "dewpoint_c": 2.925265156722489,
+          "temperature_c": 4.077361281265022,
+          "dewpoint_c": 2.9252651567224883,
           "relative_humidity_pct": 92.18835061402534,
-          "height_m": 824.4196115570576,
-          "u_ms": 9.86428153105244,
-          "v_ms": 4.036632981738188
+          "height_m": 824.419611557058,
+          "u_ms": 9.864281531052445,
+          "v_ms": 4.036632981738192
         },
         "C-LAEF": {
           "temperature_c": 3.576019287109375,
@@ -51,19 +51,19 @@
       },
       "model_minus_obs": {
         "ICON-D2": {
-          "temperature_c": -2.587646826259059,
-          "dewpoint_c": 0.32526191371285584,
-          "relative_humidity_pct": 16.96337493659759,
-          "height_m": 0.4202601589842061,
-          "u_ms": -0.6325599976082046,
-          "v_ms": 2.56139811156149,
-          "wind_vector_error_ms": 2.638350324821338
+          "temperature_c": -2.5876468262589585,
+          "dewpoint_c": 0.32526191371289626,
+          "relative_humidity_pct": 16.963374936597276,
+          "height_m": 0.4202601589764754,
+          "u_ms": -0.6325599976081993,
+          "v_ms": 2.5613981115614943,
+          "wind_vector_error_ms": 2.638350324821341
         },
         "C-LAEF": {
-          "temperature_c": -3.0889888204147082,
-          "dewpoint_c": 0.21339626123024047,
-          "relative_humidity_pct": 19.5297240296035,
-          "height_m": 0.2504083312940111,
+          "temperature_c": -3.088988820414605,
+          "dewpoint_c": 0.21339626123028177,
+          "relative_humidity_pct": 19.529724029603187,
+          "height_m": 0.2504083312858256,
           "u_ms": -0.5015812900131831,
           "v_ms": 1.7956563193984976,
           "wind_vector_error_ms": 1.8643941128117327
@@ -347,5 +347,5 @@
     "surface": "separate native rows; no surface bias",
     "plot": "native T/Td samples; C-LAEF dotted with native markers; no dense resampling"
   },
-  "generated_at": "2026-12-30T08:02:19.554418Z"
+  "generated_at": "2026-12-30T12:35:42.381462Z"
 }
