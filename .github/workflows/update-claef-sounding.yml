@@ -114,6 +114,9 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
+          export CLAEF_RANGE_CACHE_DIR
+          CLAEF_RANGE_CACHE_DIR="$(mktemp -d "$RUNNER_TEMP/claef-ranges.XXXXXX")"
+          trap 'rm -rf -- "$CLAEF_RANGE_CACHE_DIR"' EXIT
           for attempt in 1 2 3; do
             if python extract_claef.py --run "$RUN_TIME" --lead-hours 12 --publish-verification; then
               exit 0
