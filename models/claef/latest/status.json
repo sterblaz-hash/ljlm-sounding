@@ -1,1 +1,1 @@
-{"status":"warning","model_reference_time":"2027-01-01T03:00:00Z","retrieved_at":"2027-01-01T10:32:07.979099Z","forecast_hour_count":61,"attempted_at":"2027-01-01T11:34:41.448725Z","message":"GeoSphere HTTP 503 after 3 attempt(s).","previous_forecast_preserved":true}
+{"status":"ok","model_reference_time":"2027-01-01T03:00:00Z","retrieved_at":"2027-01-01T10:32:07.979099Z","forecast_hour_count":61}
