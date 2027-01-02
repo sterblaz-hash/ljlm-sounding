@@ -6,8 +6,8 @@
   "nominal_date": "2027-01-01",
   "term": "12",
   "launch_time": "2027-01-01T11:30:00Z",
-  "processed_at": "2027-01-01T12:30:20.334663Z",
-  "rendered_at": "2027-01-01T20:56:05.730554Z",
+  "processed_at": "2027-01-02T00:30:29.938750Z",
+  "rendered_at": "2027-01-02T00:30:38.120586Z",
   "latest": {
     "skewt": "diagnostics/latest_skewt.png",
     "lowlevel": "diagnostics/latest_lowlevel.png",
