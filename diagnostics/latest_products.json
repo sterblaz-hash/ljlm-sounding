@@ -2,12 +2,12 @@
   "version": 2,
   "station": 14015,
   "station_name": "Ljubljana",
-  "sounding_id": "20270101_12",
-  "nominal_date": "2027-01-01",
-  "term": "12",
-  "launch_time": "2027-01-01T11:30:00Z",
-  "processed_at": "2027-01-02T00:30:29.938750Z",
-  "rendered_at": "2027-01-02T00:30:38.120586Z",
+  "sounding_id": "20270102_00",
+  "nominal_date": "2027-01-02",
+  "term": "00",
+  "launch_time": "2027-01-01T23:33:00Z",
+  "processed_at": "2027-01-02T02:03:33.835829Z",
+  "rendered_at": "2027-01-02T02:03:38.939950Z",
   "latest": {
     "skewt": "diagnostics/latest_skewt.png",
     "lowlevel": "diagnostics/latest_lowlevel.png",
@@ -16,11 +16,11 @@
     "hodograph": "diagnostics/latest_hodograph.png"
   },
   "archive": {
-    "skewt": "diagnostics/2027/01/20270101_12_skewt.png",
-    "lowlevel": "diagnostics/2027/01/20270101_12_lowlevel.png",
-    "skewt_zoom": "diagnostics/2027/01/20270101_12_skewt_zoom.png",
-    "thetae": "diagnostics/2027/01/20270101_12_thetae.png",
-    "hodograph": "diagnostics/2027/01/20270101_12_hodograph.png"
+    "skewt": "diagnostics/2027/01/20270102_00_skewt.png",
+    "lowlevel": "diagnostics/2027/01/20270102_00_lowlevel.png",
+    "skewt_zoom": "diagnostics/2027/01/20270102_00_skewt_zoom.png",
+    "thetae": "diagnostics/2027/01/20270102_00_thetae.png",
+    "hodograph": "diagnostics/2027/01/20270102_00_hodograph.png"
   },
   "skewt": "diagnostics/latest_skewt.png",
   "skewt_zoom": "diagnostics/latest_skewt_zoom.png",
